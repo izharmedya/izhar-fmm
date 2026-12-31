@@ -20,7 +20,7 @@ for path in (root / 'schemes').glob('*.json'):
         assert (fmt,ring,rank) not in schemes
         schemes[fmt,ring,rank] = (int(rank), ring, path)
 assert len({fmt for fmt, _, _ in schemes}) == 104
-assert len(schemes) == len(manifest) == 117
+assert len(schemes) == len(manifest) == 118
 assert {root / line.split()[1] for line in manifest} == {item[2] for item in schemes.values()}
 
 
@@ -80,7 +80,7 @@ for (fmt,_,_),args in schemes.items():
     equations = check(fmt,*args)
     count += equations
     mac += equations*args[0]
-assert count == 1028456517
+assert count == 1029284617
 print(f"Verified {len(schemes)} schemes and {count:,} tensor entries ({mac:,} dense terms).")
 
 # Paprzycki's 5x7-ZT residue costs, cyclic_families/residues.csv at b737de4b.
@@ -99,5 +99,5 @@ assert {k: costs[k] for k in (27, 28, 35, 39, 41, 42)} == {
     27: 656, 28: 677, 35: 840, 39: 932, 41: 978, 42: 999
 }
 excess = [cost - 23*k for k, cost in enumerate(costs)]
-assert (max(excess[::2]), max(excess[1::2])) == (34, 35)
-print("Checked 48 residue costs. Maximum excess over 23k is 34 (even), 35 (odd).")
+assert (max(excess[::2]), max(excess[1::2])) == (33, 35)
+print("Checked 48 residue costs. Maximum excess over 23k is 33 (even), 35 (odd).")

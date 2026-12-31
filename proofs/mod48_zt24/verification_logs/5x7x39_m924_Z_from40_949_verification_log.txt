@@ -1,0 +1,82 @@
+timestamp_utc: 2026-12-31T18:44:57.912171+00:00
+bucket: v1_mod48_out
+source_candidate: /Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x39_m924_Z_from40_949.json
+sha256: dce960909b487fcb8558329403f90ecebf5be877047742b342319b0124ea0d63
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x39_m924_Z_from40_949.json",
+  "ok": true,
+  "dimension": [
+    5,
+    7,
+    39
+  ],
+  "rank": 924,
+  "ring": "Z",
+  "effective_ring": "Z",
+  "denominator": 1,
+  "denominator_lcm": 1,
+  "factor_lcm": {
+    "u": 1,
+    "v": 1,
+    "w": 1
+  },
+  "source": "pair_flip_q_init",
+  "nnz_u": 3390,
+  "nnz_v": 9628,
+  "nnz_w": 8172,
+  "nnz_total": 21190,
+  "max_abs_num": 2,
+  "max_den": 1,
+  "non_reduced_warnings": 0,
+  "is_sorted": true,
+  "omega": 2.837843531,
+  "brent": {
+    "mode": "exact_radix_full",
+    "checked_entries": 1863225,
+    "total_ops": 1721619900,
+    "error_count": 0,
+    "max_abs_err": 0,
+    "mismatches": []
+  },
+  "m2_noncommutative": {
+    "trials": 5,
+    "passed": 5,
+    "noncomm_confirmed": 5,
+    "reversed_order_failed": 5,
+    "failures": []
+  },
+  "comps": [
+    1,
+    1,
+    1
+  ],
+  "comps_ok": true,
+  "negative_controls": {
+    "all_caught": true,
+    "controls": {
+      "entry_flip": {
+        "caught": true,
+        "error_count": 26
+      },
+      "sign_flip": {
+        "caught": true,
+        "error_count": 8
+      },
+      "term_drop": {
+        "caught": true,
+        "error_count": 108
+      },
+      "swapped_order": {
+        "caught": true,
+        "error_count": 2688,
+        "note": "W transposed col-major -> row-major"
+      }
+    }
+  },
+  "elapsed_ms": 1216.01
+}
+
+=== verify_dense ===
+PASS dim=5x7x39 rank=924 ring=Z D=1 scale=1 nnz=21190 mode=int64 checked_entries=1863225 mac_ops=1721619900 errors=0 max_abs_err=0 elapsed_ms=618.565

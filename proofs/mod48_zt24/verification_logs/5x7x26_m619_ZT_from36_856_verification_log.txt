@@ -1,0 +1,82 @@
+timestamp_utc: 2026-12-31T18:44:27.668857+00:00
+bucket: v1_mod48_out
+source_candidate: /Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x26_m619_ZT_from36_856.json
+sha256: 6f8e69b4659add39a7a1b04cdc5aac029f70ebbf3f5d442cab42ff2de873628d
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x26_m619_ZT_from36_856.json",
+  "ok": true,
+  "dimension": [
+    5,
+    7,
+    26
+  ],
+  "rank": 619,
+  "ring": "ZT",
+  "effective_ring": "ZT",
+  "denominator": 1,
+  "denominator_lcm": 1,
+  "factor_lcm": {
+    "u": 1,
+    "v": 1,
+    "w": 1
+  },
+  "source": "pair_flip_q_init",
+  "nnz_u": 2314,
+  "nnz_v": 6249,
+  "nnz_w": 5285,
+  "nnz_total": 13848,
+  "max_abs_num": 1,
+  "max_den": 1,
+  "non_reduced_warnings": 0,
+  "is_sorted": true,
+  "omega": 2.830332813,
+  "brent": {
+    "mode": "exact_radix_full",
+    "checked_entries": 828100,
+    "total_ops": 512593900,
+    "error_count": 0,
+    "max_abs_err": 0,
+    "mismatches": []
+  },
+  "m2_noncommutative": {
+    "trials": 5,
+    "passed": 5,
+    "noncomm_confirmed": 5,
+    "reversed_order_failed": 5,
+    "failures": []
+  },
+  "comps": [
+    1,
+    1,
+    1
+  ],
+  "comps_ok": true,
+  "negative_controls": {
+    "all_caught": true,
+    "controls": {
+      "entry_flip": {
+        "caught": true,
+        "error_count": 8
+      },
+      "sign_flip": {
+        "caught": true,
+        "error_count": 8
+      },
+      "term_drop": {
+        "caught": true,
+        "error_count": 40
+      },
+      "swapped_order": {
+        "caught": true,
+        "error_count": 1792,
+        "note": "W transposed col-major -> row-major"
+      }
+    }
+  },
+  "elapsed_ms": 589.06
+}
+
+=== verify_dense ===
+PASS dim=5x7x26 rank=619 ring=ZT D=1 scale=1 nnz=13848 mode=int64 checked_entries=828100 mac_ops=512593900 errors=0 max_abs_err=0 elapsed_ms=227.815

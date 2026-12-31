@@ -142,3 +142,14 @@ share an ancestor and need not represent independent discoveries.
 | [17x22x26](schemes/17x22x26_m5482_Q.json) | Q | Q | 5484 | 5482 | 2 | Aligned subspace 4x4x4 / 48 |
 | [17x26x26](schemes/17x26x26_m6436_Q.json) | Q | Q | 6437 | 6436 | 1 | Aligned subspace 4x4x4 / 48 |
 | [17x26x27](schemes/17x26x27_m6768_Z.json) | Z | Z | 6897 | 6768 | 129 | Paprzycki 17x27x27 / 6897 |
+
+## v1.1 addition
+
+| Coefficients | Class | Compared in | Previous best here | Products | Saved | Surveyed reference |
+|---|---|---|---:|---:|---:|---:|
+| [5x7x26](schemes/5x7x26_m618_ZT.json) | ZT | Z | 632 | 618 | 14 | 637 |
+
+The [632-product integer scheme](schemes/5x7x26_m632_Z.json) from Phase 1 was the previous best for
+5 × 7 × 26 in this repository. The 618-product scheme is ternary, so it improves that count in every
+coefficient class, and it is the best count known to us for this format. It is also the r = 26 witness
+of the [+20/+22 family certificate](proofs/mod48_zt20_22/PROOF_TABLE_MOD48_ZT20_22.md).

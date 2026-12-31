@@ -1,0 +1,82 @@
+timestamp_utc: 2026-12-31T18:47:31.012592+00:00
+origin: compxed/fmm-4x4x6:5x7x48_m1104_ZT (source field populated; coefficients untouched)
+origin_sha256: 487496e655b47317a30ede9c5d1bf211ac325c86f9db9a0d67b7e09711ca809d
+witness_sha256: 92c0561c433fceb638f34ccf5f3ec29e03331cd5a06b66be7625d9060002d456
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/shared/mod48_zt24_proof/witnesses/r48_5x7x48_m1104_ZT.json",
+  "ok": true,
+  "dimension": [
+    5,
+    7,
+    48
+  ],
+  "rank": 1104,
+  "ring": "ZT",
+  "effective_ring": "ZT",
+  "denominator": 1,
+  "denominator_lcm": 1,
+  "factor_lcm": {
+    "u": 1,
+    "v": 1,
+    "w": 1
+  },
+  "source": "compxed/fmm-4x4x6@b737de4:5x7x48_m1104_ZT",
+  "nnz_u": 4084,
+  "nnz_v": 12420,
+  "nnz_w": 10800,
+  "nnz_total": 27304,
+  "max_abs_num": 1,
+  "max_den": 1,
+  "non_reduced_warnings": 0,
+  "is_sorted": true,
+  "omega": 2.830397467,
+  "brent": {
+    "mode": "exact_radix_full",
+    "checked_entries": 2822400,
+    "total_ops": 3115929600,
+    "error_count": 0,
+    "max_abs_err": 0,
+    "mismatches": []
+  },
+  "m2_noncommutative": {
+    "trials": 5,
+    "passed": 5,
+    "noncomm_confirmed": 5,
+    "reversed_order_failed": 5,
+    "failures": []
+  },
+  "comps": [
+    1,
+    1,
+    1
+  ],
+  "comps_ok": true,
+  "negative_controls": {
+    "all_caught": true,
+    "controls": {
+      "entry_flip": {
+        "caught": true,
+        "error_count": 1
+      },
+      "sign_flip": {
+        "caught": true,
+        "error_count": 4
+      },
+      "term_drop": {
+        "caught": true,
+        "error_count": 525
+      },
+      "swapped_order": {
+        "caught": true,
+        "error_count": 3332,
+        "note": "W transposed col-major -> row-major"
+      }
+    }
+  },
+  "elapsed_ms": 1599.65
+}
+
+=== verify_dense ===
+PASS dim=5x7x48 rank=1104 ring=ZT D=1 scale=1 nnz=27304 mode=int64 checked_entries=2822400 mac_ops=3115929600 errors=0 max_abs_err=0 elapsed_ms=964.722

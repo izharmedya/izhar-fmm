@@ -1,0 +1,82 @@
+timestamp_utc: 2026-12-31T18:44:21.226775+00:00
+bucket: v1_mod48_out
+source_candidate: /Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x20_m480_Z_from26_626.json
+sha256: 8aeb18067781c40abe58b42a7ca5c82c3e3be7ff2b69fdd9487a2a10d3cbc68d
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x20_m480_Z_from26_626.json",
+  "ok": true,
+  "dimension": [
+    5,
+    7,
+    20
+  ],
+  "rank": 480,
+  "ring": "Z",
+  "effective_ring": "Z",
+  "denominator": 1,
+  "denominator_lcm": 1,
+  "factor_lcm": {
+    "u": 1,
+    "v": 1,
+    "w": 1
+  },
+  "source": "pair_flip_q_init",
+  "nnz_u": 1789,
+  "nnz_v": 4591,
+  "nnz_w": 4033,
+  "nnz_total": 10413,
+  "max_abs_num": 2,
+  "max_den": 1,
+  "non_reduced_warnings": 0,
+  "is_sorted": true,
+  "omega": 2.827221979,
+  "brent": {
+    "mode": "exact_radix_full",
+    "checked_entries": 490000,
+    "total_ops": 235200000,
+    "error_count": 0,
+    "max_abs_err": 0,
+    "mismatches": []
+  },
+  "m2_noncommutative": {
+    "trials": 5,
+    "passed": 5,
+    "noncomm_confirmed": 5,
+    "reversed_order_failed": 5,
+    "failures": []
+  },
+  "comps": [
+    1,
+    1,
+    1
+  ],
+  "comps_ok": true,
+  "negative_controls": {
+    "all_caught": true,
+    "controls": {
+      "entry_flip": {
+        "caught": true,
+        "error_count": 42
+      },
+      "sign_flip": {
+        "caught": true,
+        "error_count": 6
+      },
+      "term_drop": {
+        "caught": true,
+        "error_count": 30
+      },
+      "swapped_order": {
+        "caught": true,
+        "error_count": 1372,
+        "note": "W transposed col-major -> row-major"
+      }
+    }
+  },
+  "elapsed_ms": 386.73
+}
+
+=== verify_dense ===
+PASS dim=5x7x20 rank=480 ring=Z D=1 scale=1 nnz=10413 mode=int64 checked_entries=490000 mac_ops=235200000 errors=0 max_abs_err=0 elapsed_ms=105.807

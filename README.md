@@ -3,7 +3,7 @@
 **AI-assisted search improved 102 matrix multiplication bounds in our December 2026 survey.**
 50 improvements hold over the rationals and 52 apply within restricted coefficient classes.
 
-[Browse the catalogue](CATALOG.md) · [Verify all 117 schemes](#verify-it-yourself) · [Cite this project](#cite)
+[Browse the catalogue](CATALOG.md) · [Verify all 118 schemes](#verify-it-yourself) · [Cite this project](#cite)
 
 [![Verify](https://github.com/izharmedya/izhar-fmm/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/izharmedya/izhar-fmm/actions/workflows/verify.yml)
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-333333)](LICENSE)
@@ -37,7 +37,7 @@ These examples come from the [catalogue](CATALOG.md). **Q** allows fractions, **
 
 ## What is this?
 
-A matrix is a grid of numbers. Multiplying two matrices combines their rows and columns, and computers do it constantly for graphics, simulations and AI. Each format, such as 5 × 7 × 22, describes multiplying a 5 × 7 matrix by a 7 × 22 matrix. The files here are recipes that give the exact same product. Fewer multiplications can make large matrix products faster, particularly when a recipe is applied repeatedly to smaller blocks, although real-world speed also depends on additions and the implementation. The repository contains 117 such recipes for 104 formats; the [catalogue](CATALOG.md) selects 102 of them for comparison.
+A matrix is a grid of numbers. Multiplying two matrices combines their rows and columns, and computers do it constantly for graphics, simulations and AI. Each format, such as 5 × 7 × 22, describes multiplying a 5 × 7 matrix by a 7 × 22 matrix. The files here are recipes that give the exact same product. Fewer multiplications can make large matrix products faster, particularly when a recipe is applied repeatedly to smaller blocks, although real-world speed also depends on additions and the implementation. The repository contains 118 such recipes for 104 formats; the [catalogue](CATALOG.md) selects 102 of them for comparison.
 
 ## How it was made
 
@@ -53,13 +53,13 @@ From a local checkout, run the following command with Python 3.10 or later.
 python3 verify.py
 ```
 
-The check compares every coefficient file against [SHA256SUMS](SHA256SUMS), validates dimensions, coefficient classes and denominators, and tests all 1,028,456,517 entries of the multiplication tensors. A successful run prints `Verified 117 schemes` followed by the residue check. GitHub Actions runs the same check on every push and pull request.
+The check compares every coefficient file against [SHA256SUMS](SHA256SUMS), validates dimensions, coefficient classes and denominators, and tests all 1,029,284,617 entries of the multiplication tensors. A successful run prints `Verified 118 schemes` followed by the residue check. The proof witnesses in [`proofs/`](proofs/) are not part of this run; see [Family bounds](#family-bounds--v11). GitHub Actions runs the same check on every push and pull request.
 
 ## Cite
 
 ```text
 İzhar Medya (2026). İzhar FMM: exact bilinear schemes for rectangular matrix multiplication.
-Version 1.0.0. https://github.com/izharmedya/izhar-fmm
+Version 1.1.0. https://github.com/izharmedya/izhar-fmm
 ```
 
 See [CITATION.cff](CITATION.cff), and please also credit the original sources of any adapted scheme. Code is under the [MIT License](LICENSE). The schemes and catalogue are under [CC BY 4.0](LICENSE-DATA), with upstream attribution preserved.
@@ -68,10 +68,46 @@ See [CITATION.cff](CITATION.cff), and please also credit the original sources of
 
 ## Technical details and version history
 
-**117 exact bilinear schemes for 104 rectangular matrix formats.**
+**118 exact bilinear schemes for 104 rectangular matrix formats.**
 The [Phase 1 catalogue](CATALOG.md) lists 102 selected schemes with their
 coefficients, comparison classes, reference counts and recorded origins.
 [Run the verifier](#verify-it-yourself) to check every coefficient file offline.
+
+## v1.1 · 5 × 7 × 26 in 618 products and family bounds
+
+This update adds one scheme, [5 × 7 × 26 with 618 ternary products](schemes/5x7x26_m618_ZT.json).
+The previous best for this format in this repository was the [632-product integer scheme](schemes/5x7x26_m632_Z.json),
+and the surveyed catalogue value was 637. The new scheme uses only coefficients in {−1, 0, 1},
+so 618 is the best count known to us for 5 × 7 × 26. It saves 14 products against 632 and 19 against 637.
+The earlier 632 file stays in the repository.
+
+### Family bounds · v1.1
+
+Two constructive certificates give upper bounds on R_ZT(5, 7, n), the number of ternary products
+(coefficients in {−1, 0, 1}) needed to multiply a 5 × 7 matrix by a 7 × n matrix, for every n ≥ 1.
+Each certificate lists 48 explicit witnesses, one for each residue of n modulo 48, including the
+1,104-product block for 5 × 7 × 48. Writing n = 48q + r, the construction uses q copies of that block
+plus the witness for r.
+
+| Certificate | Bound | Witnesses |
+|---|---|---|
+| [proofs/mod48_zt24](proofs/mod48_zt24/PROOF_TABLE_MOD48_ZT24.md) | R_ZT(5, 7, n) ≤ 23n + 24 for all n ≥ 1 | 48/48 |
+| [proofs/mod48_zt20_22](proofs/mod48_zt20_22/PROOF_TABLE_MOD48_ZT20_22.md) | R_ZT(5, 7, n) ≤ 23n + 20 for even n, and ≤ 23n + 22 for odd n, for all n ≥ 1 | 48/48 |
+
+The +24 certificate also gives R_ZT(5, 7, n) ≤ 23n + 23 for odd n ≥ 12.
+The +20/+22 certificate improves the +24 one, and its witnesses include the 618-product scheme for 5 × 7 × 26.
+According to that certificate, its witnesses strictly beat the compxed 5x7-ZT residue table on 40 of 48 residues.
+
+All 96 witnesses pass the exact check in [`verify.py`](verify.py), and each proof folder carries its own
+[SHA256SUMS](proofs/mod48_zt20_22/SHA256SUMS). The CI run checks the 118 files in `schemes/`; the witnesses were
+checked separately with the same algorithm. Small witnesses come from published schemes: r = 1 is the schoolbook
+product, and several small residues are ternary schemes from Perminov's
+[FastMatrixMultiplication](https://github.com/dronperminov/FastMatrixMultiplication) collection, as noted in each certificate.
+The 5 × 7 × 48 block is from Paprzycki's repository.
+
+Because the 618-product scheme lowers the cost at width 26, the residue argument in
+[the v1.0 family section](#5--7-family--v10--31-december-2026) now gives 23k + 33 integer products for even k
+and 23k + 35 for odd k. The ternary bounds above are stronger.
 
 ## Phase 1 · v1.0
 

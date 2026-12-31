@@ -1,0 +1,82 @@
+timestamp_utc: 2026-12-31T18:43:47.959696+00:00
+bucket: fold48_out
+source_candidate: /Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x36_m851_ZT.json
+sha256: 08e5dec2f221c376dbeb5485cba73b12c36026a0a326497c0e8efa18b1408656
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x36_m851_ZT.json",
+  "ok": true,
+  "dimension": [
+    5,
+    7,
+    36
+  ],
+  "rank": 851,
+  "ring": "ZT",
+  "effective_ring": "ZT",
+  "denominator": 1,
+  "denominator_lcm": 1,
+  "factor_lcm": {
+    "u": 1,
+    "v": 1,
+    "w": 1
+  },
+  "source": "pair_flip_q_init",
+  "nnz_u": 3147,
+  "nnz_v": 8855,
+  "nnz_w": 7701,
+  "nnz_total": 19703,
+  "max_abs_num": 1,
+  "max_den": 1,
+  "non_reduced_warnings": 0,
+  "is_sorted": true,
+  "omega": 2.835076825,
+  "brent": {
+    "mode": "exact_radix_full",
+    "checked_entries": 1587600,
+    "total_ops": 1351047600,
+    "error_count": 0,
+    "max_abs_err": 0,
+    "mismatches": []
+  },
+  "m2_noncommutative": {
+    "trials": 5,
+    "passed": 5,
+    "noncomm_confirmed": 5,
+    "reversed_order_failed": 5,
+    "failures": []
+  },
+  "comps": [
+    1,
+    1,
+    1
+  ],
+  "comps_ok": true,
+  "negative_controls": {
+    "all_caught": true,
+    "controls": {
+      "entry_flip": {
+        "caught": true,
+        "error_count": 168
+      },
+      "sign_flip": {
+        "caught": true,
+        "error_count": 24
+      },
+      "term_drop": {
+        "caught": true,
+        "error_count": 24
+      },
+      "swapped_order": {
+        "caught": true,
+        "error_count": 2492,
+        "note": "W transposed col-major -> row-major"
+      }
+    }
+  },
+  "elapsed_ms": 1595.72
+}
+
+=== verify_dense ===
+PASS dim=5x7x36 rank=851 ring=ZT D=1 scale=1 nnz=19703 mode=int64 checked_entries=1587600 mac_ops=1351047600 errors=0 max_abs_err=0 elapsed_ms=734.3

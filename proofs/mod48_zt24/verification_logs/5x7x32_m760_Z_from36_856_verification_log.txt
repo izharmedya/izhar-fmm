@@ -1,0 +1,82 @@
+timestamp_utc: 2026-12-31T18:44:37.163643+00:00
+bucket: v1_mod48_out
+source_candidate: /Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x32_m760_Z_from36_856.json
+sha256: 3fd6d5cae5c910174ee5ead0f903c8874c7c32e98ed9968bf35e33dd6785ed17
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x32_m760_Z_from36_856.json",
+  "ok": true,
+  "dimension": [
+    5,
+    7,
+    32
+  ],
+  "rank": 760,
+  "ring": "Z",
+  "effective_ring": "Z",
+  "denominator": 1,
+  "denominator_lcm": 1,
+  "factor_lcm": {
+    "u": 1,
+    "v": 1,
+    "w": 1
+  },
+  "source": "pair_flip_q_init",
+  "nnz_u": 2775,
+  "nnz_v": 7515,
+  "nnz_w": 6597,
+  "nnz_total": 16887,
+  "max_abs_num": 2,
+  "max_den": 1,
+  "non_reduced_warnings": 0,
+  "is_sorted": true,
+  "omega": 2.834313818,
+  "brent": {
+    "mode": "exact_radix_full",
+    "checked_entries": 1254400,
+    "total_ops": 953344000,
+    "error_count": 0,
+    "max_abs_err": 0,
+    "mismatches": []
+  },
+  "m2_noncommutative": {
+    "trials": 5,
+    "passed": 5,
+    "noncomm_confirmed": 5,
+    "reversed_order_failed": 5,
+    "failures": []
+  },
+  "comps": [
+    1,
+    1,
+    1
+  ],
+  "comps_ok": true,
+  "negative_controls": {
+    "all_caught": true,
+    "controls": {
+      "entry_flip": {
+        "caught": true,
+        "error_count": 24
+      },
+      "sign_flip": {
+        "caught": true,
+        "error_count": 8
+      },
+      "term_drop": {
+        "caught": true,
+        "error_count": 96
+      },
+      "swapped_order": {
+        "caught": true,
+        "error_count": 2212,
+        "note": "W transposed col-major -> row-major"
+      }
+    }
+  },
+  "elapsed_ms": 857.36
+}
+
+=== verify_dense ===
+PASS dim=5x7x32 rank=760 ring=Z D=1 scale=1 nnz=16887 mode=int64 checked_entries=1254400 mac_ops=953344000 errors=0 max_abs_err=0 elapsed_ms=362.45

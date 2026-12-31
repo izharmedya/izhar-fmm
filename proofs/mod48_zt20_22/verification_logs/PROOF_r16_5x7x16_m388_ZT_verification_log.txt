@@ -1,0 +1,82 @@
+timestamp_utc: 2026-12-31T18:58:47.009191+00:00
+origin: phase2/zt20_cascade_out:5x7x16_m388_ZT_zt20.json
+origin_sha256: 189c45e6c8ff6b754b71dd480c4bd4bc938b6bbe6d0f3dcc8251385dbe26cb37
+witness_sha256: 189c45e6c8ff6b754b71dd480c4bd4bc938b6bbe6d0f3dcc8251385dbe26cb37
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/shared/mod48_zt20_22_proof/witnesses/r16_5x7x16_m388_ZT.json",
+  "ok": true,
+  "dimension": [
+    5,
+    7,
+    16
+  ],
+  "rank": 388,
+  "ring": "ZT",
+  "effective_ring": "ZT",
+  "denominator": 1,
+  "denominator_lcm": 1,
+  "factor_lcm": {
+    "u": 1,
+    "v": 1,
+    "w": 1
+  },
+  "source": "pair_flip_q_init",
+  "nnz_u": 1494,
+  "nnz_v": 3770,
+  "nnz_w": 3176,
+  "nnz_total": 8440,
+  "max_abs_num": 1,
+  "max_den": 1,
+  "non_reduced_warnings": 0,
+  "is_sorted": true,
+  "omega": 2.826042141,
+  "brent": {
+    "mode": "exact_radix_full",
+    "checked_entries": 313600,
+    "total_ops": 121676800,
+    "error_count": 0,
+    "max_abs_err": 0,
+    "mismatches": []
+  },
+  "m2_noncommutative": {
+    "trials": 5,
+    "passed": 5,
+    "noncomm_confirmed": 5,
+    "reversed_order_failed": 5,
+    "failures": []
+  },
+  "comps": [
+    1,
+    1,
+    1
+  ],
+  "comps_ok": true,
+  "negative_controls": {
+    "all_caught": true,
+    "controls": {
+      "entry_flip": {
+        "caught": true,
+        "error_count": 1
+      },
+      "sign_flip": {
+        "caught": true,
+        "error_count": 4
+      },
+      "term_drop": {
+        "caught": true,
+        "error_count": 336
+      },
+      "swapped_order": {
+        "caught": true,
+        "error_count": 1092,
+        "note": "W transposed col-major -> row-major"
+      }
+    }
+  },
+  "elapsed_ms": 122.2
+}
+
+=== verify_dense ===
+PASS dim=5x7x16 rank=388 ring=ZT D=1 scale=1 nnz=8440 mode=int64 checked_entries=313600 mac_ops=121676800 errors=0 max_abs_err=0 elapsed_ms=29.3704

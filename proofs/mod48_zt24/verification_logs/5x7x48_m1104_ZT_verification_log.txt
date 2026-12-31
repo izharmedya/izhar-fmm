@@ -1,0 +1,16 @@
+timestamp_utc: 2026-12-31T18:45:20.136316+00:00
+bucket: blocks_canon
+source_candidate: /Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/innovator_mega/family_5x7xk/blocks_canon/5x7x48_m1104_ZT.json
+sha256: 487496e655b47317a30ede9c5d1bf211ac325c86f9db9a0d67b7e09711ca809d
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/innovator_mega/family_5x7xk/blocks_canon/5x7x48_m1104_ZT.json",
+  "ok": false,
+  "error": "SCHEMA_ERROR: source must be a non-empty string, got ''",
+  "elapsed_ms": 41.1
+}
+
+=== verify_dense ===
+
+STDERR: FAIL /Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/innovator_mega/family_5x7xk/blocks_canon/5x7x48_m1104_ZT.json: source must be non-empty

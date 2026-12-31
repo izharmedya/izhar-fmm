@@ -1,0 +1,1707 @@
+{
+  "theorem_even": "R_ZT(5, 7, n) <= 23n + 20 for ALL even n >= 2 (pure ternary ZT = {-1,0,1}, D=1)",
+  "theorem_odd": "R_ZT(5, 7, n) <= 23n + 22 for ALL odd n >= 1 (pure ternary ZT = {-1,0,1}, D=1)",
+  "verified_utc": "2026-12-31T18:59:10.958162+00:00",
+  "period": 48,
+  "period_rank_ZT": 1104,
+  "slope": 23.0,
+  "total_witnesses_dual_verified": 48,
+  "failures": 0,
+  "max_excess_even": 20,
+  "max_excess_odd": 22,
+  "even_at_max": [
+    [
+      8,
+      204
+    ],
+    [
+      10,
+      250
+    ],
+    [
+      12,
+      296
+    ],
+    [
+      14,
+      342
+    ],
+    [
+      16,
+      388
+    ],
+    [
+      18,
+      434
+    ],
+    [
+      22,
+      526
+    ],
+    [
+      24,
+      572
+    ],
+    [
+      26,
+      618
+    ],
+    [
+      28,
+      664
+    ],
+    [
+      32,
+      756
+    ],
+    [
+      34,
+      802
+    ],
+    [
+      36,
+      848
+    ],
+    [
+      38,
+      894
+    ],
+    [
+      40,
+      940
+    ],
+    [
+      42,
+      986
+    ],
+    [
+      44,
+      1032
+    ]
+  ],
+  "odd_at_max": [
+    [
+      23,
+      551
+    ],
+    [
+      27,
+      643
+    ],
+    [
+      35,
+      827
+    ],
+    [
+      37,
+      873
+    ],
+    [
+      41,
+      965
+    ],
+    [
+      43,
+      1011
+    ]
+  ],
+  "even_above_20": [],
+  "odd_above_22": [],
+  "sota_v2_Q_strictly_less_than_ZT": [],
+  "comparison_counts": {
+    "strictly_beat_compxed_5x7_ZT": 40,
+    "strictly_beat_sota_v2_ZT": 24,
+    "sota_v2_ZT_present": 32,
+    "strictly_beat_sota_v2_Q": 23,
+    "sota_v2_Q_present": 32,
+    "strictly_beat_phase1_records": 24,
+    "phase1_5x7_records_present": 24
+  },
+  "notes": "All 40/40 witnesses r=9..48 are indecomposable comps=[1,1,1], pure ZT (D=1, max|c|=1), brent=0 err, M2(Z) 5/5, neg=4/4, verify_dense int64 0 err. r=1 is schoolbook naive 1x5x7:35 (swapped_order is identity for n=1). r=2..8 are published dronperminov/catalog pure-ZT witnesses.",
+  "table": [
+    {
+      "k": 1,
+      "canonical_dim": [
+        1,
+        5,
+        7
+      ],
+      "rank_ZT": 35,
+      "excess_over_23k": 12,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 105,
+      "comps": [
+        5,
+        35,
+        7
+      ],
+      "comps_ok": false,
+      "origin": "naive (trivial schoolbook)",
+      "witness_file": "witnesses/r01_1x5x7_m35_ZT.json",
+      "witness_sha256": "5ec84091b13a9d21a7fcfbb6d1267334d7dc3711ba0ea542214621352fbc0ac9",
+      "compxed_5x7_ZT": 35,
+      "sota_v2_ZT": 35,
+      "sota_v2_Q": 35,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 35,
+      "delta_vs_compxed_5x7_ZT": 0,
+      "delta_vs_sota_v2_ZT": 0,
+      "delta_vs_sota_v2_Q": 0,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 2,
+      "canonical_dim": [
+        2,
+        5,
+        7
+      ],
+      "rank_ZT": 55,
+      "excess_over_23k": 9,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 660,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "dronperminov:2x5x7_m55_ZT.json",
+      "witness_file": "witnesses/r02_2x5x7_m55_ZT.json",
+      "witness_sha256": "7e12f30b1cf39a04d6d1d68e937fc3d45bb86016b8e23ca5727524a0aa341d22",
+      "compxed_5x7_ZT": 55,
+      "sota_v2_ZT": 55,
+      "sota_v2_Q": 55,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 55,
+      "delta_vs_compxed_5x7_ZT": 0,
+      "delta_vs_sota_v2_ZT": 0,
+      "delta_vs_sota_v2_Q": 0,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 3,
+      "canonical_dim": [
+        3,
+        5,
+        7
+      ],
+      "rank_ZT": 79,
+      "excess_over_23k": 10,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 699,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "dronperminov/catalog/seeds:3x5x7_m79_ZT.json",
+      "witness_file": "witnesses/r03_3x5x7_m79_ZT.json",
+      "witness_sha256": "52785e7c82de05f54604a4ce827b4394168263aa527c70fbdead2f2c9ac3464e",
+      "compxed_5x7_ZT": 79,
+      "sota_v2_ZT": 79,
+      "sota_v2_Q": 79,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 79,
+      "delta_vs_compxed_5x7_ZT": 0,
+      "delta_vs_sota_v2_ZT": 0,
+      "delta_vs_sota_v2_Q": 0,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 4,
+      "canonical_dim": [
+        4,
+        5,
+        7
+      ],
+      "rank_ZT": 104,
+      "excess_over_23k": 12,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 1163,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "dronperminov/catalog/seeds:4x5x7_m104_ZT.json",
+      "witness_file": "witnesses/r04_4x5x7_m104_ZT.json",
+      "witness_sha256": "54783960c65dc734cad73c880383b4f2d32040b1f2ef8846393469e71af26737",
+      "compxed_5x7_ZT": 104,
+      "sota_v2_ZT": 104,
+      "sota_v2_Q": 104,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 104,
+      "delta_vs_compxed_5x7_ZT": 0,
+      "delta_vs_sota_v2_ZT": 0,
+      "delta_vs_sota_v2_Q": 0,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 5,
+      "canonical_dim": [
+        5,
+        5,
+        7
+      ],
+      "rank_ZT": 127,
+      "excess_over_23k": 12,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 1895,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "dronperminov:5x5x7_m127_ZT.json",
+      "witness_file": "witnesses/r05_5x5x7_m127_ZT.json",
+      "witness_sha256": "0d396339ae0036a3908ddf52cca6356c25035ca27f1219a58518d36fa2818b4f",
+      "compxed_5x7_ZT": 127,
+      "sota_v2_ZT": 127,
+      "sota_v2_Q": 127,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 127,
+      "delta_vs_compxed_5x7_ZT": 0,
+      "delta_vs_sota_v2_ZT": 0,
+      "delta_vs_sota_v2_Q": 0,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 6,
+      "canonical_dim": [
+        5,
+        6,
+        7
+      ],
+      "rank_ZT": 150,
+      "excess_over_23k": 12,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 2374,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "dronperminov/catalog/seeds:5x6x7_m150_ZT.json",
+      "witness_file": "witnesses/r06_5x6x7_m150_ZT.json",
+      "witness_sha256": "1deb0077281d277847f7d7d261a0f0015b150a94a68c3adb0eca82754e937b7e",
+      "compxed_5x7_ZT": 158,
+      "sota_v2_ZT": 150,
+      "sota_v2_Q": 150,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 150,
+      "delta_vs_compxed_5x7_ZT": -8,
+      "delta_vs_sota_v2_ZT": 0,
+      "delta_vs_sota_v2_Q": 0,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 7,
+      "canonical_dim": [
+        5,
+        7,
+        7
+      ],
+      "rank_ZT": 176,
+      "excess_over_23k": 15,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 3132,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "dronperminov/catalog/seeds:5x7x7_m176_ZT.json",
+      "witness_file": "witnesses/r07_5x7x7_m176_ZT.json",
+      "witness_sha256": "a9911bbb17fa71f0c57ee2d5778a764210244ca296c05260f3fe63238be644d5",
+      "compxed_5x7_ZT": 176,
+      "sota_v2_ZT": 176,
+      "sota_v2_Q": 176,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 176,
+      "delta_vs_compxed_5x7_ZT": 0,
+      "delta_vs_sota_v2_ZT": 0,
+      "delta_vs_sota_v2_Q": 0,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 8,
+      "canonical_dim": [
+        5,
+        7,
+        8
+      ],
+      "rank_ZT": 204,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 3646,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x8_m204_ZT_zt20.json",
+      "witness_file": "witnesses/r08_5x7x8_m204_ZT.json",
+      "witness_sha256": "387fe3bcc462c6d10bf65f980f26bfaec5c3abc7703f978df5f7cc0723bd8fcb",
+      "compxed_5x7_ZT": 206,
+      "sota_v2_ZT": 204,
+      "sota_v2_Q": 204,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 204,
+      "delta_vs_compxed_5x7_ZT": -2,
+      "delta_vs_sota_v2_ZT": 0,
+      "delta_vs_sota_v2_Q": 0,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 9,
+      "canonical_dim": [
+        5,
+        7,
+        9
+      ],
+      "rank_ZT": 227,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 4251,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x9_m227_ZT_zt20.json",
+      "witness_file": "witnesses/r09_5x7x9_m227_ZT.json",
+      "witness_sha256": "b72612a239a233b921d6441f9ab2ae4bf84d59d4f3942d6f699e3df49b405f73",
+      "compxed_5x7_ZT": 231,
+      "sota_v2_ZT": 229,
+      "sota_v2_Q": 229,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 229,
+      "delta_vs_compxed_5x7_ZT": -4,
+      "delta_vs_sota_v2_ZT": -2,
+      "delta_vs_sota_v2_Q": -2,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -2
+    },
+    {
+      "k": 10,
+      "canonical_dim": [
+        5,
+        7,
+        10
+      ],
+      "rank_ZT": 250,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 4736,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x10_m250_ZT_zt20.json",
+      "witness_file": "witnesses/r10_5x7x10_m250_ZT.json",
+      "witness_sha256": "388b1bce0711772561a19257728bfe194dc8fedf6e5a493f7f4370354d6b0214",
+      "compxed_5x7_ZT": 254,
+      "sota_v2_ZT": 254,
+      "sota_v2_Q": 254,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 254,
+      "delta_vs_compxed_5x7_ZT": -4,
+      "delta_vs_sota_v2_ZT": -4,
+      "delta_vs_sota_v2_Q": -4,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 11,
+      "canonical_dim": [
+        5,
+        7,
+        11
+      ],
+      "rank_ZT": 274,
+      "excess_over_23k": 21,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 5280,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x11_m274_ZT_zt20.json",
+      "witness_file": "witnesses/r11_5x7x11_m274_ZT.json",
+      "witness_sha256": "8b497110564475534dc047e7c2294b0d27f973f0074c490ec55f846e51d79039",
+      "compxed_5x7_ZT": 280,
+      "sota_v2_ZT": 277,
+      "sota_v2_Q": 276,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 277,
+      "delta_vs_compxed_5x7_ZT": -6,
+      "delta_vs_sota_v2_ZT": -3,
+      "delta_vs_sota_v2_Q": -2,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -3
+    },
+    {
+      "k": 12,
+      "canonical_dim": [
+        5,
+        7,
+        12
+      ],
+      "rank_ZT": 296,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 5868,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x12_m296_ZT_zt20.json",
+      "witness_file": "witnesses/r12_5x7x12_m296_ZT.json",
+      "witness_sha256": "c608ad579913776c29da24cff24ff97d78a04163503ccfc8e3f8cebad33b31ac",
+      "compxed_5x7_ZT": 303,
+      "sota_v2_ZT": 298,
+      "sota_v2_Q": 296,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 300,
+      "delta_vs_compxed_5x7_ZT": -7,
+      "delta_vs_sota_v2_ZT": -2,
+      "delta_vs_sota_v2_Q": 0,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 13,
+      "canonical_dim": [
+        5,
+        7,
+        13
+      ],
+      "rank_ZT": 318,
+      "excess_over_23k": 19,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 6503,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x13_m318_ZT_zt20.json",
+      "witness_file": "witnesses/r13_5x7x13_m318_ZT.json",
+      "witness_sha256": "0bdec0c9fa6b9a6a69c3630a6d0ad98e51b80084baadeabba309626205079699",
+      "compxed_5x7_ZT": 333,
+      "sota_v2_ZT": 325,
+      "sota_v2_Q": 322,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 322,
+      "delta_vs_compxed_5x7_ZT": -15,
+      "delta_vs_sota_v2_ZT": -7,
+      "delta_vs_sota_v2_Q": -4,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 14,
+      "canonical_dim": [
+        5,
+        7,
+        14
+      ],
+      "rank_ZT": 342,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 7003,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x14_m342_ZT_zt20.json",
+      "witness_file": "witnesses/r14_5x7x14_m342_ZT.json",
+      "witness_sha256": "de3cb178f619a57844b3000bdbe0c1d3c8f0cdfb61517668cb1938d3bc6c5daf",
+      "compxed_5x7_ZT": 346,
+      "sota_v2_ZT": 346,
+      "sota_v2_Q": 346,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 346,
+      "delta_vs_compxed_5x7_ZT": -4,
+      "delta_vs_sota_v2_ZT": -4,
+      "delta_vs_sota_v2_Q": -4,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 15,
+      "canonical_dim": [
+        5,
+        7,
+        15
+      ],
+      "rank_ZT": 364,
+      "excess_over_23k": 19,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 7709,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x15_m364_ZT_zt20.json",
+      "witness_file": "witnesses/r15_5x7x15_m364_ZT.json",
+      "witness_sha256": "0f3f8b4b2c6798598ce43d51e9101079ca2265a77696d63c2031d9cf5b0e49a9",
+      "compxed_5x7_ZT": 381,
+      "sota_v2_ZT": 377,
+      "sota_v2_Q": 374,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 368,
+      "delta_vs_compxed_5x7_ZT": -17,
+      "delta_vs_sota_v2_ZT": -13,
+      "delta_vs_sota_v2_Q": -10,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 16,
+      "canonical_dim": [
+        5,
+        7,
+        16
+      ],
+      "rank_ZT": 388,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 8440,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x16_m388_ZT_zt20.json",
+      "witness_file": "witnesses/r16_5x7x16_m388_ZT.json",
+      "witness_sha256": "189c45e6c8ff6b754b71dd480c4bd4bc938b6bbe6d0f3dcc8251385dbe26cb37",
+      "compxed_5x7_ZT": 401,
+      "sota_v2_ZT": 400,
+      "sota_v2_Q": 396,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 392,
+      "delta_vs_compxed_5x7_ZT": -13,
+      "delta_vs_sota_v2_ZT": -12,
+      "delta_vs_sota_v2_Q": -8,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 17,
+      "canonical_dim": [
+        5,
+        7,
+        17
+      ],
+      "rank_ZT": 410,
+      "excess_over_23k": 19,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 9050,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x17_m410_ZT_zt20.json",
+      "witness_file": "witnesses/r17_5x7x17_m410_ZT.json",
+      "witness_sha256": "de8160456b55269d979ccc7a934d9f850a00fcb5c8d8a55fd0310482ad4638be",
+      "compxed_5x7_ZT": 425,
+      "sota_v2_ZT": 425,
+      "sota_v2_Q": 421,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 414,
+      "delta_vs_compxed_5x7_ZT": -15,
+      "delta_vs_sota_v2_ZT": -15,
+      "delta_vs_sota_v2_Q": -11,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 18,
+      "canonical_dim": [
+        5,
+        7,
+        18
+      ],
+      "rank_ZT": 434,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 9540,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x18_m434_ZT_zt20.json",
+      "witness_file": "witnesses/r18_5x7x18_m434_ZT.json",
+      "witness_sha256": "92b701e613474f6f76666a0d74d8e0cc30cfb79a0fa6aec631f67d34d4ad61aa",
+      "compxed_5x7_ZT": 450,
+      "sota_v2_ZT": 448,
+      "sota_v2_Q": 446,
+      "phase1_best_records": "441 Z",
+      "mod48_zt24_rank": 438,
+      "delta_vs_compxed_5x7_ZT": -16,
+      "delta_vs_sota_v2_ZT": -14,
+      "delta_vs_sota_v2_Q": -12,
+      "delta_vs_phase1_records": -7,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 19,
+      "canonical_dim": [
+        5,
+        7,
+        19
+      ],
+      "rank_ZT": 456,
+      "excess_over_23k": 19,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 10089,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x19_m456_ZT_zt20.json",
+      "witness_file": "witnesses/r19_5x7x19_m456_ZT.json",
+      "witness_sha256": "27351c26f36e1fb9f3d2bf5833d2cf037dbeaccfc1466d1b56c6a9119ece4657",
+      "compxed_5x7_ZT": 473,
+      "sota_v2_ZT": 473,
+      "sota_v2_Q": 471,
+      "phase1_best_records": "462 Z",
+      "mod48_zt24_rank": 460,
+      "delta_vs_compxed_5x7_ZT": -17,
+      "delta_vs_sota_v2_ZT": -17,
+      "delta_vs_sota_v2_Q": -15,
+      "delta_vs_phase1_records": -6,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 20,
+      "canonical_dim": [
+        5,
+        7,
+        20
+      ],
+      "rank_ZT": 478,
+      "excess_over_23k": 18,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 10645,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x20_m478_ZT_zt20.json",
+      "witness_file": "witnesses/r20_5x7x20_m478_ZT.json",
+      "witness_sha256": "9d20f2d49fdc093456185ddfaa90ed7e791ac398b7ec9d10a349b6f61f88a96a",
+      "compxed_5x7_ZT": 500,
+      "sota_v2_ZT": 496,
+      "sota_v2_Q": 493,
+      "phase1_best_records": "487 Z",
+      "mod48_zt24_rank": 484,
+      "delta_vs_compxed_5x7_ZT": -22,
+      "delta_vs_sota_v2_ZT": -18,
+      "delta_vs_sota_v2_Q": -15,
+      "delta_vs_phase1_records": -9,
+      "delta_vs_zt24": -6
+    },
+    {
+      "k": 21,
+      "canonical_dim": [
+        5,
+        7,
+        21
+      ],
+      "rank_ZT": 502,
+      "excess_over_23k": 19,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 11222,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x21_m502_ZT_zt20.json",
+      "witness_file": "witnesses/r21_5x7x21_m502_ZT.json",
+      "witness_sha256": "739b147d73c2be60114806e23853e2e57465cc8071db88197574c0f7cf8f7a56",
+      "compxed_5x7_ZT": 522,
+      "sota_v2_ZT": 522,
+      "sota_v2_Q": 522,
+      "phase1_best_records": "516 Z",
+      "mod48_zt24_rank": 506,
+      "delta_vs_compxed_5x7_ZT": -20,
+      "delta_vs_sota_v2_ZT": -20,
+      "delta_vs_sota_v2_Q": -20,
+      "delta_vs_phase1_records": -14,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 22,
+      "canonical_dim": [
+        5,
+        7,
+        22
+      ],
+      "rank_ZT": 526,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 11709,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x22_m526_ZT_zt20.json",
+      "witness_file": "witnesses/r22_5x7x22_m526_ZT.json",
+      "witness_sha256": "bb73d8feeeba0c3d7ae6636969cf4f8b6560fc127dedfc2ecdd010bbb7d926fb",
+      "compxed_5x7_ZT": 546,
+      "sota_v2_ZT": 546,
+      "sota_v2_Q": 546,
+      "phase1_best_records": "533 Z",
+      "mod48_zt24_rank": 530,
+      "delta_vs_compxed_5x7_ZT": -20,
+      "delta_vs_sota_v2_ZT": -20,
+      "delta_vs_sota_v2_Q": -20,
+      "delta_vs_phase1_records": -7,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 23,
+      "canonical_dim": [
+        5,
+        7,
+        23
+      ],
+      "rank_ZT": 551,
+      "excess_over_23k": 22,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 12230,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x23_m551_ZT_zt20.json",
+      "witness_file": "witnesses/r23_5x7x23_m551_ZT.json",
+      "witness_sha256": "5709304dc377ab2a88c3753969949b8cb94c35e0bc520a8c8b9c538f5e3f814a",
+      "compxed_5x7_ZT": 568,
+      "sota_v2_ZT": 567,
+      "sota_v2_Q": 567,
+      "phase1_best_records": "563 Z",
+      "mod48_zt24_rank": 552,
+      "delta_vs_compxed_5x7_ZT": -17,
+      "delta_vs_sota_v2_ZT": -16,
+      "delta_vs_sota_v2_Q": -16,
+      "delta_vs_phase1_records": -12,
+      "delta_vs_zt24": -1
+    },
+    {
+      "k": 24,
+      "canonical_dim": [
+        5,
+        7,
+        24
+      ],
+      "rank_ZT": 572,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 12825,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x24_m572_ZT_zt20.json",
+      "witness_file": "witnesses/r24_5x7x24_m572_ZT.json",
+      "witness_sha256": "be933ab11abbd49212686331a108835d489aeb49e8967ee0a4200696c6f7351d",
+      "compxed_5x7_ZT": 582,
+      "sota_v2_ZT": 582,
+      "sota_v2_Q": 582,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 576,
+      "delta_vs_compxed_5x7_ZT": -10,
+      "delta_vs_sota_v2_ZT": -10,
+      "delta_vs_sota_v2_Q": -10,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 25,
+      "canonical_dim": [
+        5,
+        7,
+        25
+      ],
+      "rank_ZT": 595,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 13400,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x25_m595_ZT_zt20.json",
+      "witness_file": "witnesses/r25_5x7x25_m595_ZT.json",
+      "witness_sha256": "10670397c2f1f88dc16aa30a837dc49474c5d5e40b14138698aed4bfa803abcb",
+      "compxed_5x7_ZT": 616,
+      "sota_v2_ZT": 616,
+      "sota_v2_Q": 616,
+      "phase1_best_records": "610 Z",
+      "mod48_zt24_rank": 598,
+      "delta_vs_compxed_5x7_ZT": -21,
+      "delta_vs_sota_v2_ZT": -21,
+      "delta_vs_sota_v2_Q": -21,
+      "delta_vs_phase1_records": -15,
+      "delta_vs_zt24": -3
+    },
+    {
+      "k": 26,
+      "canonical_dim": [
+        5,
+        7,
+        26
+      ],
+      "rank_ZT": 618,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 13855,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x26_m618_ZT_zt20.json",
+      "witness_file": "witnesses/r26_5x7x26_m618_ZT.json",
+      "witness_sha256": "cb547283f0e59f247baf49a7db9ac019ddf2b1ea8a2697a09e480efd7786a080",
+      "compxed_5x7_ZT": 637,
+      "sota_v2_ZT": 637,
+      "sota_v2_Q": 637,
+      "phase1_best_records": "632 Z",
+      "mod48_zt24_rank": 619,
+      "delta_vs_compxed_5x7_ZT": -19,
+      "delta_vs_sota_v2_ZT": -19,
+      "delta_vs_sota_v2_Q": -19,
+      "delta_vs_phase1_records": -14,
+      "delta_vs_zt24": -1
+    },
+    {
+      "k": 27,
+      "canonical_dim": [
+        5,
+        7,
+        27
+      ],
+      "rank_ZT": 643,
+      "excess_over_23k": 22,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 14266,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x27_m643_ZT_from36_856.json",
+      "witness_file": "witnesses/r27_5x7x27_m643_ZT.json",
+      "witness_sha256": "71f85b87696dc303a9a30be330ee97bc59c4eedb49f6aa4330d011b932aea8f7",
+      "compxed_5x7_ZT": 661,
+      "sota_v2_ZT": 661,
+      "sota_v2_Q": 661,
+      "phase1_best_records": "656 Z",
+      "mod48_zt24_rank": 643,
+      "delta_vs_compxed_5x7_ZT": -18,
+      "delta_vs_sota_v2_ZT": -18,
+      "delta_vs_sota_v2_Q": -18,
+      "delta_vs_phase1_records": -13,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 28,
+      "canonical_dim": [
+        5,
+        7,
+        28
+      ],
+      "rank_ZT": 664,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 14876,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x28_m664_ZT_from36_856.json",
+      "witness_file": "witnesses/r28_5x7x28_m664_ZT.json",
+      "witness_sha256": "9d9590bb5a576f3029bcd790996272a4d1e40a678263704bac6686e676b83629",
+      "compxed_5x7_ZT": 684,
+      "sota_v2_ZT": 684,
+      "sota_v2_Q": 684,
+      "phase1_best_records": "677 Z",
+      "mod48_zt24_rank": 664,
+      "delta_vs_compxed_5x7_ZT": -20,
+      "delta_vs_sota_v2_ZT": -20,
+      "delta_vs_sota_v2_Q": -20,
+      "delta_vs_phase1_records": -13,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 29,
+      "canonical_dim": [
+        5,
+        7,
+        29
+      ],
+      "rank_ZT": 688,
+      "excess_over_23k": 21,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 15403,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x29_m688_ZT_zt20.json",
+      "witness_file": "witnesses/r29_5x7x29_m688_ZT.json",
+      "witness_sha256": "d1a4145f486bbba4c135b82fbd19d5ead3ffa33d4b70d00623819eb73c097c9e",
+      "compxed_5x7_ZT": 705,
+      "sota_v2_ZT": 705,
+      "sota_v2_Q": 705,
+      "phase1_best_records": "698 Z",
+      "mod48_zt24_rank": 690,
+      "delta_vs_compxed_5x7_ZT": -17,
+      "delta_vs_sota_v2_ZT": -17,
+      "delta_vs_sota_v2_Q": -17,
+      "delta_vs_phase1_records": -10,
+      "delta_vs_zt24": -2
+    },
+    {
+      "k": 30,
+      "canonical_dim": [
+        5,
+        7,
+        30
+      ],
+      "rank_ZT": 709,
+      "excess_over_23k": 19,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 16066,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x30_m709_ZT_zt20.json",
+      "witness_file": "witnesses/r30_5x7x30_m709_ZT.json",
+      "witness_sha256": "3e4b1bba78aa535ca11055c26f9e6d429c9e27254058e92fc38223e370e0580f",
+      "compxed_5x7_ZT": 726,
+      "sota_v2_ZT": 726,
+      "sota_v2_Q": 726,
+      "phase1_best_records": "723 Z",
+      "mod48_zt24_rank": 713,
+      "delta_vs_compxed_5x7_ZT": -17,
+      "delta_vs_sota_v2_ZT": -17,
+      "delta_vs_sota_v2_Q": -17,
+      "delta_vs_phase1_records": -14,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 31,
+      "canonical_dim": [
+        5,
+        7,
+        31
+      ],
+      "rank_ZT": 734,
+      "excess_over_23k": 21,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 16692,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x31_m734_ZT_zt20.json",
+      "witness_file": "witnesses/r31_5x7x31_m734_ZT.json",
+      "witness_sha256": "3534c105fbf100cdacab37817570ae9d55c97e71f1fec2129ea1f6d875300f65",
+      "compxed_5x7_ZT": 749,
+      "sota_v2_ZT": 749,
+      "sota_v2_Q": 749,
+      "phase1_best_records": "744 Z",
+      "mod48_zt24_rank": 736,
+      "delta_vs_compxed_5x7_ZT": -15,
+      "delta_vs_sota_v2_ZT": -15,
+      "delta_vs_sota_v2_Q": -15,
+      "delta_vs_phase1_records": -10,
+      "delta_vs_zt24": -2
+    },
+    {
+      "k": 32,
+      "canonical_dim": [
+        5,
+        7,
+        32
+      ],
+      "rank_ZT": 756,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 17529,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x32_m756_ZT_zt20.json",
+      "witness_file": "witnesses/r32_5x7x32_m756_ZT.json",
+      "witness_sha256": "97cb760bfadac3437459ba473827a6197fe66c75c009d531144717a1c5a05a53",
+      "compxed_5x7_ZT": 772,
+      "sota_v2_ZT": 772,
+      "sota_v2_Q": 772,
+      "phase1_best_records": "767 Z",
+      "mod48_zt24_rank": 760,
+      "delta_vs_compxed_5x7_ZT": -16,
+      "delta_vs_sota_v2_ZT": -16,
+      "delta_vs_sota_v2_Q": -16,
+      "delta_vs_phase1_records": -11,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 33,
+      "canonical_dim": [
+        5,
+        7,
+        33
+      ],
+      "rank_ZT": 779,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 17214,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x33_m779_ZT_from38_902.json",
+      "witness_file": "witnesses/r33_5x7x33_m779_ZT.json",
+      "witness_sha256": "ec3afc3c18c4ba4c48319c08d68eb76a4407c1351af998dba42b1ecb9fd83087",
+      "compxed_5x7_ZT": 795,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "791 Z",
+      "mod48_zt24_rank": 779,
+      "delta_vs_compxed_5x7_ZT": -16,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -12,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 34,
+      "canonical_dim": [
+        5,
+        7,
+        34
+      ],
+      "rank_ZT": 802,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 18629,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x34_m802_ZT_zt20.json",
+      "witness_file": "witnesses/r34_5x7x34_m802_ZT.json",
+      "witness_sha256": "55b594dba9277e0a8a13436f9e6a466176826d73a66efe01f0ef3737e7001db8",
+      "compxed_5x7_ZT": 806,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 806,
+      "delta_vs_compxed_5x7_ZT": -4,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": -4
+    },
+    {
+      "k": 35,
+      "canonical_dim": [
+        5,
+        7,
+        35
+      ],
+      "rank_ZT": 827,
+      "excess_over_23k": 22,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 19109,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/zt20_cascade_out:5x7x35_m827_ZT_zt20.json",
+      "witness_file": "witnesses/r35_5x7x35_m827_ZT.json",
+      "witness_sha256": "773bd836b8d065beabf454494067a3278ef5ea4a8c88ef2a7bae95c24ce23758",
+      "compxed_5x7_ZT": 841,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "840 Z",
+      "mod48_zt24_rank": 828,
+      "delta_vs_compxed_5x7_ZT": -14,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -13,
+      "delta_vs_zt24": -1
+    },
+    {
+      "k": 36,
+      "canonical_dim": [
+        5,
+        7,
+        36
+      ],
+      "rank_ZT": 848,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 19805,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x36_m848_ZT_from48_1104.json",
+      "witness_file": "witnesses/r36_5x7x36_m848_ZT.json",
+      "witness_sha256": "d98497aab5ade59fc3ccf774adafe0ac81156e520b234eacb2ad363214dcb25a",
+      "compxed_5x7_ZT": 861,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "856 Z",
+      "mod48_zt24_rank": 848,
+      "delta_vs_compxed_5x7_ZT": -13,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -8,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 37,
+      "canonical_dim": [
+        5,
+        7,
+        37
+      ],
+      "rank_ZT": 873,
+      "excess_over_23k": 22,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 20326,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x37_m873_ZT_from48_1104.json",
+      "witness_file": "witnesses/r37_5x7x37_m873_ZT.json",
+      "witness_sha256": "2c81723e7e42a16acb2e1e9893cf27529eca90dfd55d9608903b5b9bf0c09515",
+      "compxed_5x7_ZT": 885,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "884 Z",
+      "mod48_zt24_rank": 873,
+      "delta_vs_compxed_5x7_ZT": -12,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -11,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 38,
+      "canonical_dim": [
+        5,
+        7,
+        38
+      ],
+      "rank_ZT": 894,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 20869,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x38_m894_ZT_from48_1104.json",
+      "witness_file": "witnesses/r38_5x7x38_m894_ZT.json",
+      "witness_sha256": "5882840f035274f8b5538e5aa15d8b76c96b9d201a8cfd3903d7be8719577ae9",
+      "compxed_5x7_ZT": 910,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "902 Z",
+      "mod48_zt24_rank": 894,
+      "delta_vs_compxed_5x7_ZT": -16,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -8,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 39,
+      "canonical_dim": [
+        5,
+        7,
+        39
+      ],
+      "rank_ZT": 917,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 21036,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x39_m917_ZT_from43_1023.json",
+      "witness_file": "witnesses/r39_5x7x39_m917_ZT.json",
+      "witness_sha256": "cbef532724f0b497a10eca5bd42f732a33211d2d04af172b19643a8c65790d77",
+      "compxed_5x7_ZT": 933,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "932 Z",
+      "mod48_zt24_rank": 917,
+      "delta_vs_compxed_5x7_ZT": -16,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -15,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 40,
+      "canonical_dim": [
+        5,
+        7,
+        40
+      ],
+      "rank_ZT": 940,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 21828,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x40_m940_ZT_from48_1104.json",
+      "witness_file": "witnesses/r40_5x7x40_m940_ZT.json",
+      "witness_sha256": "cdb0baf1d36784a704b70e174e0a1c56d87a5f01eacf0c6511af353cc2bb05c2",
+      "compxed_5x7_ZT": 960,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "949 Z",
+      "mod48_zt24_rank": 940,
+      "delta_vs_compxed_5x7_ZT": -20,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -9,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 41,
+      "canonical_dim": [
+        5,
+        7,
+        41
+      ],
+      "rank_ZT": 965,
+      "excess_over_23k": 22,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 22392,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x41_m965_ZT_from48_1104.json",
+      "witness_file": "witnesses/r41_5x7x41_m965_ZT.json",
+      "witness_sha256": "b76698988bb2c8c5ede3fd1bdd824fc99adbce6088751556bd4997aff838c817",
+      "compxed_5x7_ZT": 982,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "978 Z",
+      "mod48_zt24_rank": 965,
+      "delta_vs_compxed_5x7_ZT": -17,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -13,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 42,
+      "canonical_dim": [
+        5,
+        7,
+        42
+      ],
+      "rank_ZT": 986,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 22925,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x42_m986_ZT_from48_1104.json",
+      "witness_file": "witnesses/r42_5x7x42_m986_ZT.json",
+      "witness_sha256": "c0e0030654fc02f9aa0c7bc44286674ffa163d66c9d0a8aaf03d7bf0ebe15425",
+      "compxed_5x7_ZT": 1004,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "999 Z",
+      "mod48_zt24_rank": 986,
+      "delta_vs_compxed_5x7_ZT": -18,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -13,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 43,
+      "canonical_dim": [
+        5,
+        7,
+        43
+      ],
+      "rank_ZT": 1011,
+      "excess_over_23k": 22,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 23439,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x43_m1011_ZT_from48_1104.json",
+      "witness_file": "witnesses/r43_5x7x43_m1011_ZT.json",
+      "witness_sha256": "5d76b4346a9d8750f8204fe36cbc8d5f8c11b4055cff7ed53e2da2f69a1bdd07",
+      "compxed_5x7_ZT": 1026,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": "1023 ZT",
+      "mod48_zt24_rank": 1011,
+      "delta_vs_compxed_5x7_ZT": -15,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": -12,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 44,
+      "canonical_dim": [
+        5,
+        7,
+        44
+      ],
+      "rank_ZT": 1032,
+      "excess_over_23k": 20,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 24050,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x44_m1032_ZT_from48_1104.json",
+      "witness_file": "witnesses/r44_5x7x44_m1032_ZT.json",
+      "witness_sha256": "53f22fc2da1101e3e4032072de00f43fa3749799e89804f34fa93c1f9d7a062b",
+      "compxed_5x7_ZT": 1044,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 1032,
+      "delta_vs_compxed_5x7_ZT": -12,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 45,
+      "canonical_dim": [
+        5,
+        7,
+        45
+      ],
+      "rank_ZT": 1056,
+      "excess_over_23k": 21,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 24628,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x45_m1056_ZT_from48_1104.json",
+      "witness_file": "witnesses/r45_5x7x45_m1056_ZT.json",
+      "witness_sha256": "176bcd8c99b5453ac9a70451c1dda77882ee97156dc8125c82a55d1373a52907",
+      "compxed_5x7_ZT": 1063,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 1056,
+      "delta_vs_compxed_5x7_ZT": -7,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 46,
+      "canonical_dim": [
+        5,
+        7,
+        46
+      ],
+      "rank_ZT": 1076,
+      "excess_over_23k": 18,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 25216,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/v1_mod48_out:5x7x46_m1076_ZT_from48_1104.json",
+      "witness_file": "witnesses/r46_5x7x46_m1076_ZT.json",
+      "witness_sha256": "c96e2a429f356232fc4e8762adbd1d17d0794d2501829d44d11d154f9da6e062",
+      "compxed_5x7_ZT": 1078,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 1076,
+      "delta_vs_compxed_5x7_ZT": -2,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 47,
+      "canonical_dim": [
+        5,
+        7,
+        47
+      ],
+      "rank_ZT": 1093,
+      "excess_over_23k": 12,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 26485,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "phase2/fold48_out:fold48_5x7x47_m1093_ZT.json",
+      "witness_file": "witnesses/r47_5x7x47_m1093_ZT.json",
+      "witness_sha256": "b4dae0d4cfafab89829d1958f25c4f2baf4fe878081bc423a43f3f3326362f34",
+      "compxed_5x7_ZT": 1093,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 1093,
+      "delta_vs_compxed_5x7_ZT": 0,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    },
+    {
+      "k": 48,
+      "canonical_dim": [
+        5,
+        7,
+        48
+      ],
+      "rank_ZT": 1104,
+      "excess_over_23k": 0,
+      "D": 1,
+      "max_abs_coeff": 1,
+      "effective_ring": "ZT",
+      "nnz": 27304,
+      "comps": [
+        1,
+        1,
+        1
+      ],
+      "comps_ok": true,
+      "origin": "compxed/fmm-4x4x6:5x7x48_m1104_ZT (source field populated; coefficients untouched)",
+      "witness_file": "witnesses/r48_5x7x48_m1104_ZT.json",
+      "witness_sha256": "92c0561c433fceb638f34ccf5f3ec29e03331cd5a06b66be7625d9060002d456",
+      "compxed_5x7_ZT": 1104,
+      "sota_v2_ZT": null,
+      "sota_v2_Q": null,
+      "phase1_best_records": null,
+      "mod48_zt24_rank": 1104,
+      "delta_vs_compxed_5x7_ZT": 0,
+      "delta_vs_sota_v2_ZT": null,
+      "delta_vs_sota_v2_Q": null,
+      "delta_vs_phase1_records": null,
+      "delta_vs_zt24": 0
+    }
+  ]
+}

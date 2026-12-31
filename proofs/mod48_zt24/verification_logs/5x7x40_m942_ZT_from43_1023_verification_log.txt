@@ -1,0 +1,82 @@
+timestamp_utc: 2026-12-31T18:45:01.752590+00:00
+bucket: v1_mod48_out
+source_candidate: /Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x40_m942_ZT_from43_1023.json
+sha256: 1aeebeeb74cf9ea7060754d5cbf27b4bf141e2aafa8a101983a7b99d9de75536
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x40_m942_ZT_from43_1023.json",
+  "ok": true,
+  "dimension": [
+    5,
+    7,
+    40
+  ],
+  "rank": 942,
+  "ring": "ZT",
+  "effective_ring": "ZT",
+  "denominator": 1,
+  "denominator_lcm": 1,
+  "factor_lcm": {
+    "u": 1,
+    "v": 1,
+    "w": 1
+  },
+  "source": "pair_flip_q_init",
+  "nnz_u": 3471,
+  "nnz_v": 9830,
+  "nnz_w": 8374,
+  "nnz_total": 21675,
+  "max_abs_num": 1,
+  "max_den": 1,
+  "non_reduced_warnings": 0,
+  "is_sorted": true,
+  "omega": 2.835915324,
+  "brent": {
+    "mode": "exact_radix_full",
+    "checked_entries": 1960000,
+    "total_ops": 1846320000,
+    "error_count": 0,
+    "max_abs_err": 0,
+    "mismatches": []
+  },
+  "m2_noncommutative": {
+    "trials": 5,
+    "passed": 5,
+    "noncomm_confirmed": 5,
+    "reversed_order_failed": 5,
+    "failures": []
+  },
+  "comps": [
+    1,
+    1,
+    1
+  ],
+  "comps_ok": true,
+  "negative_controls": {
+    "all_caught": true,
+    "controls": {
+      "entry_flip": {
+        "caught": true,
+        "error_count": 4
+      },
+      "sign_flip": {
+        "caught": true,
+        "error_count": 12
+      },
+      "term_drop": {
+        "caught": true,
+        "error_count": 40
+      },
+      "swapped_order": {
+        "caught": true,
+        "error_count": 2772,
+        "note": "W transposed col-major -> row-major"
+      }
+    }
+  },
+  "elapsed_ms": 1240.84
+}
+
+=== verify_dense ===
+PASS dim=5x7x40 rank=942 ring=ZT D=1 scale=1 nnz=21675 mode=int64 checked_entries=1960000 mac_ops=1846320000 errors=0 max_abs_err=0 elapsed_ms=658.191

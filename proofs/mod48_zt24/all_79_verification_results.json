@@ -1,0 +1,2048 @@
+[
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x12_m300_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x12_m300_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      12
+    ],
+    "k": 12,
+    "rank": 300,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 5773,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.832885076,
+    "sha256": "526330673df4bab482fd54c0c9ebf32fe3b222536653fb1f8132f5b5138c46dc",
+    "dense_line": "PASS dim=5x7x12 rank=300 ring=ZT D=1 scale=1 nnz=5773 mode=int64 checked_entries=176400 mac_ops=52920000 errors=0 max_abs_err=0 elapsed_ms=34.5855"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x13_m322_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x13_m322_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      13
+    ],
+    "k": 13,
+    "rank": 322,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 6494,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.830524965,
+    "sha256": "d444901e05ec2bbaaf665bf0121305663dc9c5ebe3b8df83b7146ecc5ea2c73a",
+    "dense_line": "PASS dim=5x7x13 rank=322 ring=ZT D=1 scale=1 nnz=6494 mode=int64 checked_entries=207025 mac_ops=66662050 errors=0 max_abs_err=0 elapsed_ms=42.0107"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x14_m346_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x14_m346_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      14
+    ],
+    "k": 14,
+    "rank": 346,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 6782,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.831476989,
+    "sha256": "10e460ff7df72965287a410672a7c1447e71ed677ec74243be27b876249ffb37",
+    "dense_line": "PASS dim=5x7x14 rank=346 ring=ZT D=1 scale=1 nnz=6782 mode=int64 checked_entries=240100 mac_ops=83074600 errors=0 max_abs_err=0 elapsed_ms=48.2383"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x15_m368_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x15_m368_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      15
+    ],
+    "k": 15,
+    "rank": 368,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 7503,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.829813477,
+    "sha256": "00a6a959b08f1247da33e075eb6af421ac258668ef831e38a45f4901b3869474",
+    "dense_line": "PASS dim=5x7x15 rank=368 ring=ZT D=1 scale=1 nnz=7503 mode=int64 checked_entries=275625 mac_ops=101430000 errors=0 max_abs_err=0 elapsed_ms=56.6425"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x16_m392_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x16_m392_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      16
+    ],
+    "k": 16,
+    "rank": 392,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 7973,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.830904627,
+    "sha256": "fc2451b53213f651ca91b1e84e9885b13b2924b32dbf547c7502bbf8aaad7cfd",
+    "dense_line": "PASS dim=5x7x16 rank=392 ring=ZT D=1 scale=1 nnz=7973 mode=int64 checked_entries=313600 mac_ops=122931200 errors=0 max_abs_err=0 elapsed_ms=69.2641"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x17_m414_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x17_m414_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      17
+    ],
+    "k": 17,
+    "rank": 414,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 8694,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.829682111,
+    "sha256": "1c801ee50e97102aee9b775a4c5273c2e2495e0e8434c87a0a9625609ca723e0",
+    "dense_line": "PASS dim=5x7x17 rank=414 ring=ZT D=1 scale=1 nnz=8694 mode=int64 checked_entries=354025 mac_ops=146566350 errors=0 max_abs_err=0 elapsed_ms=82.4836"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x18_m438_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x18_m438_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      18
+    ],
+    "k": 18,
+    "rank": 438,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 9447,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.830817541,
+    "sha256": "6b45b84a9c1f6765417ac5d25cca251bf2027b3bf674fec27fa56827f4fd6e66",
+    "dense_line": "PASS dim=5x7x18 rank=438 ring=ZT D=1 scale=1 nnz=9447 mode=int64 checked_entries=396900 mac_ops=173842200 errors=0 max_abs_err=0 elapsed_ms=100.47"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x19_m460_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x19_m460_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      19
+    ],
+    "k": 19,
+    "rank": 460,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 10168,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.829889557,
+    "sha256": "a984f41b09151f2ff7e4ab36ba76ce8f9b41706a6c382ddd25320bb62bb09646",
+    "dense_line": "PASS dim=5x7x19 rank=460 ring=ZT D=1 scale=1 nnz=10168 mode=int64 checked_entries=442225 mac_ops=203423500 errors=0 max_abs_err=0 elapsed_ms=107.602"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x20_m484_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x20_m484_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      20
+    ],
+    "k": 20,
+    "rank": 484,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 10547,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.831022331,
+    "sha256": "ab2980c267599dce1773cf51e5b2188f3538e20a376ad5d90cdd2523b49dfc99",
+    "dense_line": "PASS dim=5x7x20 rank=484 ring=ZT D=1 scale=1 nnz=10547 mode=int64 checked_entries=490000 mac_ops=237160000 errors=0 max_abs_err=0 elapsed_ms=128.513"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x21_m506_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x21_m506_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      21
+    ],
+    "k": 21,
+    "rank": 506,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 11268,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.830299475,
+    "sha256": "59742b1c78b400c1dbd261e9bc54110a9d71977c94f8e75d3c963f3a871924de",
+    "dense_line": "PASS dim=5x7x21 rank=506 ring=ZT D=1 scale=1 nnz=11268 mode=int64 checked_entries=540225 mac_ops=273353850 errors=0 max_abs_err=0 elapsed_ms=147.895"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x22_m530_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x22_m530_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      22
+    ],
+    "k": 22,
+    "rank": 530,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 11723,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.831406156,
+    "sha256": "d202e7e503675908094dcb90d4131343beeb7b6ec35adf764bdf917cc565c17a",
+    "dense_line": "PASS dim=5x7x22 rank=530 ring=ZT D=1 scale=1 nnz=11723 mode=int64 checked_entries=592900 mac_ops=314237000 errors=0 max_abs_err=0 elapsed_ms=167.724"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x23_m552_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x23_m552_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      23
+    ],
+    "k": 23,
+    "rank": 552,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 12444,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.83083106,
+    "sha256": "12e0a8043781e7e2e01a987287677452e9dc89fcb6164d0fa4fcef4c6f335dfc",
+    "dense_line": "PASS dim=5x7x23 rank=552 ring=ZT D=1 scale=1 nnz=12444 mode=int64 checked_entries=648025 mac_ops=357709800 errors=0 max_abs_err=0 elapsed_ms=229.089"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x24_m576_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x24_m576_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      24
+    ],
+    "k": 24,
+    "rank": 576,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 12741,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.831900321,
+    "sha256": "f333c1b4bd543e2b1330dda4181a515bf83a8222d43de09ea5a7d7405256f258",
+    "dense_line": "PASS dim=5x7x24 rank=576 ring=ZT D=1 scale=1 nnz=12741 mode=int64 checked_entries=705600 mac_ops=406425600 errors=0 max_abs_err=0 elapsed_ms=239.491"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x25_m598_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x25_m598_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      25
+    ],
+    "k": 25,
+    "rank": 598,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 13462,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.831434653,
+    "sha256": "b1c3bf0de618a06a617ca4db1edd69b4213f3e8dfcb0ea608d4ca3ea30ee375d",
+    "dense_line": "PASS dim=5x7x25 rank=598 ring=ZT D=1 scale=1 nnz=13462 mode=int64 checked_entries=765625 mac_ops=457843750 errors=0 max_abs_err=0 elapsed_ms=257.297"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x26_m622_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x26_m622_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      26
+    ],
+    "k": 26,
+    "rank": 622,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 13746,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.832461613,
+    "sha256": "560fe8c3ed540df987fa215257a4027d3ef7e26b68985c779e4a3609de6b33d0",
+    "dense_line": "PASS dim=5x7x26 rank=622 ring=ZT D=1 scale=1 nnz=13746 mode=int64 checked_entries=828100 mac_ops=515078200 errors=0 max_abs_err=0 elapsed_ms=279.839"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x27_m644_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x27_m644_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      27
+    ],
+    "k": 27,
+    "rank": 644,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 14467,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.832078886,
+    "sha256": "56321f8432e102535087d984144aac13920b660de0ad9d3617bc119192e2c07f",
+    "dense_line": "PASS dim=5x7x27 rank=644 ring=ZT D=1 scale=1 nnz=14467 mode=int64 checked_entries=893025 mac_ops=575108100 errors=0 max_abs_err=0 elapsed_ms=313.746"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x28_m668_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x28_m668_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      28
+    ],
+    "k": 28,
+    "rank": 668,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 14829,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.833062153,
+    "sha256": "7a48ef5298c1b8b64757dbd4c1e12ee88806804385e77c49d2d93cbfb369d7f7",
+    "dense_line": "PASS dim=5x7x28 rank=668 ring=ZT D=1 scale=1 nnz=14829 mode=int64 checked_entries=960400 mac_ops=641547200 errors=0 max_abs_err=0 elapsed_ms=366.405"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x29_m690_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x29_m690_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      29
+    ],
+    "k": 29,
+    "rank": 690,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 15550,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.832743544,
+    "sha256": "2ecb0ef4c1afa6ced86708dcd139615f7a1ae0441da5d3e38577593242e2bef7",
+    "dense_line": "PASS dim=5x7x29 rank=690 ring=ZT D=1 scale=1 nnz=15550 mode=int64 checked_entries=1030225 mac_ops=710855250 errors=0 max_abs_err=0 elapsed_ms=424.815"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x30_m714_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x30_m714_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      30
+    ],
+    "k": 30,
+    "rank": 714,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 15877,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.833683622,
+    "sha256": "14b3c82d69b4f914ff47e488600499304e34b3087c44269c9c2923f3b10b8cfd",
+    "dense_line": "PASS dim=5x7x30 rank=714 ring=ZT D=1 scale=1 nnz=15877 mode=int64 checked_entries=1102500 mac_ops=787185000 errors=0 max_abs_err=0 elapsed_ms=580.025"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x31_m736_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x31_m736_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      31
+    ],
+    "k": 31,
+    "rank": 736,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 16598,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.833415425,
+    "sha256": "e89261d98341093c26f30e8b9cb7556f49794ad55a195625e00ba1f4e1a29add",
+    "dense_line": "PASS dim=5x7x31 rank=736 ring=ZT D=1 scale=1 nnz=16598 mode=int64 checked_entries=1177225 mac_ops=866437600 errors=0 max_abs_err=0 elapsed_ms=532.148"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x32_m760_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x32_m760_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      32
+    ],
+    "k": 32,
+    "rank": 760,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 17065,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834313818,
+    "sha256": "bd4a60eb3dac05474e297c66fe2df86249b2ec81ad7c7fc92841f40aaff75f0a",
+    "dense_line": "PASS dim=5x7x32 rank=760 ring=ZT D=1 scale=1 nnz=17065 mode=int64 checked_entries=1254400 mac_ops=953344000 errors=0 max_abs_err=0 elapsed_ms=528.839"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x33_m782_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x33_m782_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      33
+    ],
+    "k": 33,
+    "rank": 782,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 17786,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834085848,
+    "sha256": "eae42df1e43d6a9c2741158a1234a5dc5ba624d8e43b902171d249b7815d4d4c",
+    "dense_line": "PASS dim=5x7x33 rank=782 ring=ZT D=1 scale=1 nnz=17786 mode=int64 checked_entries=1334025 mac_ops=1043207550 errors=0 max_abs_err=0 elapsed_ms=572.498"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x34_m806_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x34_m806_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      34
+    ],
+    "k": 34,
+    "rank": 806,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 18615,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834944559,
+    "sha256": "a8b7cc2750ef7a72b7190c7466197efc59b54c9cbd8a7e5796140f5252e4d9ed",
+    "dense_line": "PASS dim=5x7x34 rank=806 ring=ZT D=1 scale=1 nnz=18615 mode=int64 checked_entries=1416100 mac_ops=1141376600 errors=0 max_abs_err=0 elapsed_ms=683.082"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x35_m828_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x35_m828_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      35
+    ],
+    "k": 35,
+    "rank": 828,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 19336,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834749104,
+    "sha256": "31f5e769444962bbee93a6facae8029743594d018e05126646d76d42651e9f3d",
+    "dense_line": "PASS dim=5x7x35 rank=828 ring=ZT D=1 scale=1 nnz=19336 mode=int64 checked_entries=1500625 mac_ops=1242517500 errors=0 max_abs_err=0 elapsed_ms=751.935"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x36_m851_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x36_m851_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      36
+    ],
+    "k": 36,
+    "rank": 851,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 19703,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.835076825,
+    "sha256": "08e5dec2f221c376dbeb5485cba73b12c36026a0a326497c0e8efa18b1408656",
+    "dense_line": "PASS dim=5x7x36 rank=851 ring=ZT D=1 scale=1 nnz=19703 mode=int64 checked_entries=1587600 mac_ops=1351047600 errors=0 max_abs_err=0 elapsed_ms=734.3"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x37_m874_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x37_m874_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      37
+    ],
+    "k": 37,
+    "rank": 874,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 20378,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.835401477,
+    "sha256": "586e01bea3ca900c5c872a60a9713f278c2c895811e4b1c71d710902625f931a",
+    "dense_line": "PASS dim=5x7x37 rank=874 ring=ZT D=1 scale=1 nnz=20378 mode=int64 checked_entries=1677025 mac_ops=1465719850 errors=0 max_abs_err=0 elapsed_ms=800.508"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x38_m898_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x38_m898_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      38
+    ],
+    "k": 38,
+    "rank": 898,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 20882,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.836187511,
+    "sha256": "f11d02ab8ecb1406a5421e1c04fc7efbedef14aca447e0df1e7a48e470b911d1",
+    "dense_line": "PASS dim=5x7x38 rank=898 ring=ZT D=1 scale=1 nnz=20882 mode=int64 checked_entries=1768900 mac_ops=1588472200 errors=0 max_abs_err=0 elapsed_ms=850.991"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x39_m923_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x39_m923_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      39
+    ],
+    "k": 39,
+    "rank": 923,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 21523,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837393531,
+    "sha256": "1166bf2c71267e334171402e41fe76aa4799aca6960e613f3620a02001abd56e",
+    "dense_line": "PASS dim=5x7x39 rank=923 ring=ZT D=1 scale=1 nnz=21523 mode=int64 checked_entries=1863225 mac_ops=1719756675 errors=0 max_abs_err=0 elapsed_ms=847.514"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x40_m944_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x40_m944_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      40
+    ],
+    "k": 40,
+    "rank": 944,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 22000,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.836793634,
+    "sha256": "81e37409cfbaf1e0d6dc759ab5a04554a7c28a9deb703c890b4493d06e29ebc3",
+    "dense_line": "PASS dim=5x7x40 rank=944 ring=ZT D=1 scale=1 nnz=22000 mode=int64 checked_entries=1960000 mac_ops=1850240000 errors=0 max_abs_err=0 elapsed_ms=899.302"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x41_m969_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x41_m969_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      41
+    ],
+    "k": 41,
+    "rank": 969,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 22492,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837944766,
+    "sha256": "91722e096075044b37e954110f5131a3dbfdd14abb4390cc5ed9437776ab2f46",
+    "dense_line": "PASS dim=5x7x41 rank=969 ring=ZT D=1 scale=1 nnz=22492 mode=int64 checked_entries=2059225 mac_ops=1995389025 errors=0 max_abs_err=0 elapsed_ms=965.632"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x42_m990_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x42_m990_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      42
+    ],
+    "k": 42,
+    "rank": 990,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 23162,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837387175,
+    "sha256": "ba99d1030009a8b0e7417dc2ecc59070ea90eafa6d08f8c4c8a19c2c974a0f9b",
+    "dense_line": "PASS dim=5x7x42 rank=990 ring=ZT D=1 scale=1 nnz=23162 mode=int64 checked_entries=2160900 mac_ops=2139291000 errors=0 max_abs_err=0 elapsed_ms=1104.5"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x43_m1014_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x43_m1014_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      43
+    ],
+    "k": 43,
+    "rank": 1014,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 23759,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.838083485,
+    "sha256": "df50a50bc4a40a506a72fe43bee09e90a6d187c3029f230fd5b17399d579b88e",
+    "dense_line": "PASS dim=5x7x43 rank=1014 ring=ZT D=1 scale=1 nnz=23759 mode=int64 checked_entries=2265025 mac_ops=2296735350 errors=0 max_abs_err=0 elapsed_ms=1096.33"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x44_m1036_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x44_m1036_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      44
+    ],
+    "k": 44,
+    "rank": 1036,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 24407,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837967204,
+    "sha256": "3c2b91ce47da7d901fb8bc2e7ba0906a664ab9de748a7ad73d28ad8f38b0dee9",
+    "dense_line": "PASS dim=5x7x44 rank=1036 ring=ZT D=1 scale=1 nnz=24407 mode=int64 checked_entries=2371600 mac_ops=2456977600 errors=0 max_abs_err=0 elapsed_ms=1161.51"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x45_m1059_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x45_m1059_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      45
+    ],
+    "k": 45,
+    "rank": 1059,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 25051,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.838251982,
+    "sha256": "f65c7565447de31cadd23401758243f1b9dd880e2069bbf68499f8e61f1a64f3",
+    "dense_line": "PASS dim=5x7x45 rank=1059 ring=ZT D=1 scale=1 nnz=25051 mode=int64 checked_entries=2480625 mac_ops=2626981875 errors=0 max_abs_err=0 elapsed_ms=1124.8"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x46_m1078_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x46_m1078_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      46
+    ],
+    "k": 46,
+    "rank": 1078,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 25768,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837028462,
+    "sha256": "b84bb79db71fe1f6e2726089e04a7974a132e2341707aca7ea5b8e88262a5f6d",
+    "dense_line": "PASS dim=5x7x46 rank=1078 ring=ZT D=1 scale=1 nnz=25768 mode=int64 checked_entries=2592100 mac_ops=2794283800 errors=0 max_abs_err=0 elapsed_ms=1166.81"
+  },
+  {
+    "bucket": "fold48_out",
+    "file": "fold48_5x7x47_m1093_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/fold48_out/fold48_5x7x47_m1093_ZT.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      47
+    ],
+    "k": 47,
+    "rank": 1093,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 26485,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834387517,
+    "sha256": "b4dae0d4cfafab89829d1958f25c4f2baf4fe878081bc423a43f3f3326362f34",
+    "dense_line": "PASS dim=5x7x47 rank=1093 ring=ZT D=1 scale=1 nnz=26485 mode=int64 checked_entries=2706025 mac_ops=2957685325 errors=0 max_abs_err=0 elapsed_ms=1240.86"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x20_m480_Z_from26_626.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x20_m480_Z_from26_626.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      20
+    ],
+    "k": 20,
+    "rank": 480,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 10413,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.827221979,
+    "sha256": "8aeb18067781c40abe58b42a7ca5c82c3e3be7ff2b69fdd9487a2a10d3cbc68d",
+    "dense_line": "PASS dim=5x7x20 rank=480 ring=Z D=1 scale=1 nnz=10413 mode=int64 checked_entries=490000 mac_ops=235200000 errors=0 max_abs_err=0 elapsed_ms=105.807"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x21_m503_Z_from26_626.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x21_m503_Z_from26_626.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      21
+    ],
+    "k": 21,
+    "rank": 503,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 10959,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.827596468,
+    "sha256": "afdd247582e889bfa64126fcf7fd27fcd709c1e7bca65cd796a0633ced4bd120",
+    "dense_line": "PASS dim=5x7x21 rank=503 ring=Z D=1 scale=1 nnz=10959 mode=int64 checked_entries=540225 mac_ops=271733175 errors=0 max_abs_err=0 elapsed_ms=123.971"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x22_m526_Z_from26_626.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x22_m526_Z_from26_626.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      22
+    ],
+    "k": 22,
+    "rank": 526,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 11463,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.827986649,
+    "sha256": "1456e110da4c7bb13de71370cda965248e8f89799300274c10e0853995bfb26e",
+    "dense_line": "PASS dim=5x7x22 rank=526 ring=Z D=1 scale=1 nnz=11463 mode=int64 checked_entries=592900 mac_ops=311865400 errors=0 max_abs_err=0 elapsed_ms=137.013"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x23_m549_Z_from26_626.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x23_m549_Z_from26_626.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      23
+    ],
+    "k": 23,
+    "rank": 549,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 12060,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.828387599,
+    "sha256": "032a474fa527777176677435438462c6fb7a1b9efacbcf700eb61cde9fd96a6b",
+    "dense_line": "PASS dim=5x7x23 rank=549 ring=Z D=1 scale=1 nnz=12060 mode=int64 checked_entries=648025 mac_ops=355765725 errors=0 max_abs_err=0 elapsed_ms=160.969"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x24_m575_Z_from26_626.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x24_m575_Z_from26_626.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      24
+    ],
+    "k": 24,
+    "rank": 575,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 12631,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.831126142,
+    "sha256": "b28971026c7be30347914d225869d8fb7a9abe7e3bd59d06952b97c8fe17361d",
+    "dense_line": "PASS dim=5x7x24 rank=575 ring=Z D=1 scale=1 nnz=12631 mode=int64 checked_entries=705600 mac_ops=405720000 errors=0 max_abs_err=0 elapsed_ms=173.034"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x24_m576_Z_from29_698.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x24_m576_Z_from29_698.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      24
+    ],
+    "k": 24,
+    "rank": 576,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 12640,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.831900321,
+    "sha256": "9b856e3c5a54a50a8640491a6b3040675e2b821eefdb10fe4a1365905d2fdbe4",
+    "dense_line": "PASS dim=5x7x24 rank=576 ring=Z D=1 scale=1 nnz=12640 mode=int64 checked_entries=705600 mac_ops=406425600 errors=0 max_abs_err=0 elapsed_ms=178.282"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x25_m597_Z_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x25_m597_Z_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      25
+    ],
+    "k": 25,
+    "rank": 597,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 12918,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.830693473,
+    "sha256": "84d80f1907723ca3f09803f585532399fae537f1a535c2395e6b4ae48360ac2c",
+    "dense_line": "PASS dim=5x7x25 rank=597 ring=Z D=1 scale=1 nnz=12918 mode=int64 checked_entries=765625 mac_ops=457078125 errors=0 max_abs_err=0 elapsed_ms=194.883"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x25_m598_ZT_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x25_m598_ZT_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      25
+    ],
+    "k": 25,
+    "rank": 598,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 13162,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.831434653,
+    "sha256": "1ba5fb9260592a6204e47ea419198d08b60ea7605bd5b6338fc797d3901f99d8",
+    "dense_line": "PASS dim=5x7x25 rank=598 ring=ZT D=1 scale=1 nnz=13162 mode=int64 checked_entries=765625 mac_ops=457843750 errors=0 max_abs_err=0 elapsed_ms=198.066"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x25_m601_Z_from29_698.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x25_m601_Z_from29_698.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      25
+    ],
+    "k": 25,
+    "rank": 601,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 13209,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.833650781,
+    "sha256": "c40325e645a5a940a80de0cfcd5aea0526ee1c5f1e5a147b9eb922e0700e8e3c",
+    "dense_line": "PASS dim=5x7x25 rank=601 ring=Z D=1 scale=1 nnz=13209 mode=int64 checked_entries=765625 mac_ops=460140625 errors=0 max_abs_err=0 elapsed_ms=201.871"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x26_m619_ZT_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x26_m619_ZT_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      26
+    ],
+    "k": 26,
+    "rank": 619,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 13848,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.830332813,
+    "sha256": "6f8e69b4659add39a7a1b04cdc5aac029f70ebbf3f5d442cab42ff2de873628d",
+    "dense_line": "PASS dim=5x7x26 rank=619 ring=ZT D=1 scale=1 nnz=13848 mode=int64 checked_entries=828100 mac_ops=512593900 errors=0 max_abs_err=0 elapsed_ms=227.815"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x27_m643_ZT_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x27_m643_ZT_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      27
+    ],
+    "k": 27,
+    "rank": 643,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 14266,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.831398419,
+    "sha256": "71f85b87696dc303a9a30be330ee97bc59c4eedb49f6aa4330d011b932aea8f7",
+    "dense_line": "PASS dim=5x7x27 rank=643 ring=ZT D=1 scale=1 nnz=14266 mode=int64 checked_entries=893025 mac_ops=574215075 errors=0 max_abs_err=0 elapsed_ms=257.899"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x27_m652_Z_from29_698.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x27_m652_Z_from29_698.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      27
+    ],
+    "k": 27,
+    "rank": 652,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 14498,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837484886,
+    "sha256": "a5cbccd926f811603cfc633a8e29ecd0027cd64e1ab87347761725a49e9abd11",
+    "dense_line": "PASS dim=5x7x27 rank=652 ring=Z D=1 scale=1 nnz=14498 mode=int64 checked_entries=893025 mac_ops=582252300 errors=0 max_abs_err=0 elapsed_ms=249.653"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x28_m664_ZT_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x28_m664_ZT_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      28
+    ],
+    "k": 28,
+    "rank": 664,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 14876,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.830446119,
+    "sha256": "9d9590bb5a576f3029bcd790996272a4d1e40a678263704bac6686e676b83629",
+    "dense_line": "PASS dim=5x7x28 rank=664 ring=ZT D=1 scale=1 nnz=14876 mode=int64 checked_entries=960400 mac_ops=637705600 errors=0 max_abs_err=0 elapsed_ms=268.166"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x28_m675_Z_from29_698.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x28_m675_Z_from29_698.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      28
+    ],
+    "k": 28,
+    "rank": 675,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 15089,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837602743,
+    "sha256": "cd181e78461d19852f7a5f920428a9632e37d1cf1358138eba6fa09d08fac054",
+    "dense_line": "PASS dim=5x7x28 rank=675 ring=Z D=1 scale=1 nnz=15089 mode=int64 checked_entries=960400 mac_ops=648270000 errors=0 max_abs_err=0 elapsed_ms=274.729"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x29_m689_Z_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x29_m689_Z_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      29
+    ],
+    "k": 29,
+    "rank": 689,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 15348,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.83211503,
+    "sha256": "b4aac74d5a4924d4ec2e9c6436615f66dbaf7a0d01fabc0462d3767ccf1eecc9",
+    "dense_line": "PASS dim=5x7x29 rank=689 ring=Z D=1 scale=1 nnz=15348 mode=int64 checked_entries=1030225 mac_ops=709825025 errors=0 max_abs_err=0 elapsed_ms=300.691"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x29_m691_ZT_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x29_m691_ZT_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      29
+    ],
+    "k": 29,
+    "rank": 691,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 15415,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.833371148,
+    "sha256": "ac7641f1f505f75461a7f92c8009afc31035b0448ae32069b3313a6d33df2aa6",
+    "dense_line": "PASS dim=5x7x29 rank=691 ring=ZT D=1 scale=1 nnz=15415 mode=int64 checked_entries=1030225 mac_ops=711885475 errors=0 max_abs_err=0 elapsed_ms=287.518"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x30_m713_ZT_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x30_m713_ZT_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      30
+    ],
+    "k": 30,
+    "rank": 713,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 15987,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.833079209,
+    "sha256": "df15a8721ce36d9cb54339241cc803b61565a98c7cfa50567e281e4c41639de3",
+    "dense_line": "PASS dim=5x7x30 rank=713 ring=ZT D=1 scale=1 nnz=15987 mode=int64 checked_entries=1102500 mac_ops=786082500 errors=0 max_abs_err=0 elapsed_ms=327.443"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x31_m735_Z_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x31_m735_Z_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      31
+    ],
+    "k": 31,
+    "rank": 735,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 16523,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.832831842,
+    "sha256": "1997b4f23ca06cfa7d74fbca59ed97cf4590274151ad9b1f8754454cf0dd1601",
+    "dense_line": "PASS dim=5x7x31 rank=735 ring=Z D=1 scale=1 nnz=16523 mode=int64 checked_entries=1177225 mac_ops=865260375 errors=0 max_abs_err=0 elapsed_ms=353.39"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x32_m760_Z_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x32_m760_Z_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      32
+    ],
+    "k": 32,
+    "rank": 760,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 16887,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834313818,
+    "sha256": "3fd6d5cae5c910174ee5ead0f903c8874c7c32e98ed9968bf35e33dd6785ed17",
+    "dense_line": "PASS dim=5x7x32 rank=760 ring=Z D=1 scale=1 nnz=16887 mode=int64 checked_entries=1254400 mac_ops=953344000 errors=0 max_abs_err=0 elapsed_ms=362.45"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x33_m779_ZT_from38_902.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x33_m779_ZT_from38_902.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      33
+    ],
+    "k": 33,
+    "rank": 779,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 17214,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.832450663,
+    "sha256": "ec3afc3c18c4ba4c48319c08d68eb76a4407c1351af998dba42b1ecb9fd83087",
+    "dense_line": "PASS dim=5x7x33 rank=779 ring=ZT D=1 scale=1 nnz=17214 mode=int64 checked_entries=1334025 mac_ops=1039205475 errors=0 max_abs_err=0 elapsed_ms=406.677"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x33_m785_Z_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x33_m785_Z_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      33
+    ],
+    "k": 33,
+    "rank": 785,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 17468,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.835714771,
+    "sha256": "86fcae883ba1d2cdf3028486f862b824f1ed63deb5aaa6cb763bbede414a3216",
+    "dense_line": "PASS dim=5x7x33 rank=785 ring=Z D=1 scale=1 nnz=17468 mode=int64 checked_entries=1334025 mac_ops=1047209625 errors=0 max_abs_err=0 elapsed_ms=392.768"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x35_m831_ZT_from38_902.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x35_m831_ZT_from38_902.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      35
+    ],
+    "k": 35,
+    "rank": 831,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 18324,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.836274963,
+    "sha256": "e10524569a0712cae40e96be830daba35202113faa540fc7b12ffad06de74380",
+    "dense_line": "PASS dim=5x7x35 rank=831 ring=ZT D=1 scale=1 nnz=18324 mode=int64 checked_entries=1500625 mac_ops=1247019375 errors=0 max_abs_err=0 elapsed_ms=481.565"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x35_m831_Z_from36_856.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x35_m831_Z_from36_856.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      35
+    ],
+    "k": 35,
+    "rank": 831,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 18640,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.836274963,
+    "sha256": "ff535878473975512856fd1f1850e2c1dc3805c9c5610bbe9aa4e51b1dad6558",
+    "dense_line": "PASS dim=5x7x35 rank=831 ring=Z D=1 scale=1 nnz=18640 mode=int64 checked_entries=1500625 mac_ops=1247019375 errors=0 max_abs_err=0 elapsed_ms=468.568"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x36_m848_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x36_m848_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      36
+    ],
+    "k": 36,
+    "rank": 848,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 19805,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.833592769,
+    "sha256": "d98497aab5ade59fc3ccf774adafe0ac81156e520b234eacb2ad363214dcb25a",
+    "dense_line": "PASS dim=5x7x36 rank=848 ring=ZT D=1 scale=1 nnz=19805 mode=int64 checked_entries=1587600 mac_ops=1346284800 errors=0 max_abs_err=0 elapsed_ms=492.486"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x36_m852_ZT_from38_902.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x36_m852_ZT_from38_902.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      36
+    ],
+    "k": 36,
+    "rank": 852,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 18883,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.835570348,
+    "sha256": "0fe6621b94697fa057ab7d388ca814c85b4409dea0639e18651c0d4ee1c0e6e7",
+    "dense_line": "PASS dim=5x7x36 rank=852 ring=ZT D=1 scale=1 nnz=18883 mode=int64 checked_entries=1587600 mac_ops=1352635200 errors=0 max_abs_err=0 elapsed_ms=494.772"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x37_m873_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x37_m873_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      37
+    ],
+    "k": 37,
+    "rank": 873,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 20326,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834922223,
+    "sha256": "2c81723e7e42a16acb2e1e9893cf27529eca90dfd55d9608903b5b9bf0c09515",
+    "dense_line": "PASS dim=5x7x37 rank=873 ring=ZT D=1 scale=1 nnz=20326 mode=int64 checked_entries=1677025 mac_ops=1464042825 errors=0 max_abs_err=0 elapsed_ms=534.617"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x37_m877_Z_from38_902.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x37_m877_Z_from38_902.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      37
+    ],
+    "k": 37,
+    "rank": 877,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 19482,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.836835955,
+    "sha256": "b68af234fab50887d50cd3a35a1ad5b00c8f990033d2718540ab6f7ccc900d48",
+    "dense_line": "PASS dim=5x7x37 rank=877 ring=Z D=1 scale=1 nnz=19482 mode=int64 checked_entries=1677025 mac_ops=1470750925 errors=0 max_abs_err=0 elapsed_ms=537.518"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x38_m894_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x38_m894_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      38
+    ],
+    "k": 38,
+    "rank": 894,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 20869,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834325562,
+    "sha256": "5882840f035274f8b5538e5aa15d8b76c96b9d201a8cfd3903d7be8719577ae9",
+    "dense_line": "PASS dim=5x7x38 rank=894 ring=ZT D=1 scale=1 nnz=20869 mode=int64 checked_entries=1768900 mac_ops=1581396600 errors=0 max_abs_err=0 elapsed_ms=564.881"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x38_m895_ZT_from43_1023.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x38_m895_ZT_from43_1023.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      38
+    ],
+    "k": 38,
+    "rank": 895,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 20426,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834791829,
+    "sha256": "f4049804229bb5f6035bff3f482c664f54a370c26ea21bd03c83e82e70c5418b",
+    "dense_line": "PASS dim=5x7x38 rank=895 ring=ZT D=1 scale=1 nnz=20426 mode=int64 checked_entries=1768900 mac_ops=1583165500 errors=0 max_abs_err=0 elapsed_ms=604.415"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x38_m900_Z_from40_949.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x38_m900_Z_from40_949.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      38
+    ],
+    "k": 38,
+    "rank": 900,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 20418,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837115378,
+    "sha256": "45853f4cd73fe8ab3d2e6308ba4eeddf6967cf4ee27fd9033b712d8a1083cc90",
+    "dense_line": "PASS dim=5x7x38 rank=900 ring=Z D=1 scale=1 nnz=20418 mode=int64 checked_entries=1768900 mac_ops=1592010000 errors=0 max_abs_err=0 elapsed_ms=586.983"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x39_m917_ZT_from43_1023.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x39_m917_ZT_from43_1023.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      39
+    ],
+    "k": 39,
+    "rank": 917,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 21036,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.834683248,
+    "sha256": "cbef532724f0b497a10eca5bd42f732a33211d2d04af172b19643a8c65790d77",
+    "dense_line": "PASS dim=5x7x39 rank=917 ring=ZT D=1 scale=1 nnz=21036 mode=int64 checked_entries=1863225 mac_ops=1708577325 errors=0 max_abs_err=0 elapsed_ms=637.885"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x39_m924_Z_from40_949.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x39_m924_Z_from40_949.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      39
+    ],
+    "k": 39,
+    "rank": 924,
+    "ring_declared": "Z",
+    "effective_ring": "Z",
+    "D": 1,
+    "max_abs": 2,
+    "nnz": 21190,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837843531,
+    "sha256": "dce960909b487fcb8558329403f90ecebf5be877047742b342319b0124ea0d63",
+    "dense_line": "PASS dim=5x7x39 rank=924 ring=Z D=1 scale=1 nnz=21190 mode=int64 checked_entries=1863225 mac_ops=1721619900 errors=0 max_abs_err=0 elapsed_ms=618.565"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x40_m940_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x40_m940_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      40
+    ],
+    "k": 40,
+    "rank": 940,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 21828,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.835035148,
+    "sha256": "cdb0baf1d36784a704b70e174e0a1c56d87a5f01eacf0c6511af353cc2bb05c2",
+    "dense_line": "PASS dim=5x7x40 rank=940 ring=ZT D=1 scale=1 nnz=21828 mode=int64 checked_entries=1960000 mac_ops=1842400000 errors=0 max_abs_err=0 elapsed_ms=670.052"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x40_m942_ZT_from43_1023.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x40_m942_ZT_from43_1023.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      40
+    ],
+    "k": 40,
+    "rank": 942,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 21675,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.835915324,
+    "sha256": "1aeebeeb74cf9ea7060754d5cbf27b4bf141e2aafa8a101983a7b99d9de75536",
+    "dense_line": "PASS dim=5x7x40 rank=942 ring=ZT D=1 scale=1 nnz=21675 mode=int64 checked_entries=1960000 mac_ops=1846320000 errors=0 max_abs_err=0 elapsed_ms=658.191"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x41_m965_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x41_m965_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      41
+    ],
+    "k": 41,
+    "rank": 965,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 22392,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.836237562,
+    "sha256": "b76698988bb2c8c5ede3fd1bdd824fc99adbce6088751556bd4997aff838c817",
+    "dense_line": "PASS dim=5x7x41 rank=965 ring=ZT D=1 scale=1 nnz=22392 mode=int64 checked_entries=2059225 mac_ops=1987152125 errors=0 max_abs_err=0 elapsed_ms=692.251"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x41_m967_ZT_from43_1023.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x41_m967_ZT_from43_1023.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      41
+    ],
+    "k": 41,
+    "rank": 967,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 22443,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.837092047,
+    "sha256": "e85d23e2ed5c2be0aac4335f2defa852283d7cb6f1e5bdba580ad1959d013912",
+    "dense_line": "PASS dim=5x7x41 rank=967 ring=ZT D=1 scale=1 nnz=22443 mode=int64 checked_entries=2059225 mac_ops=1991270575 errors=0 max_abs_err=0 elapsed_ms=701.798"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x42_m986_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x42_m986_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      42
+    ],
+    "k": 42,
+    "rank": 986,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 22925,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.835721778,
+    "sha256": "c0e0030654fc02f9aa0c7bc44286674ffa163d66c9d0a8aaf03d7bf0ebe15425",
+    "dense_line": "PASS dim=5x7x42 rank=986 ring=ZT D=1 scale=1 nnz=22925 mode=int64 checked_entries=2160900 mac_ops=2130647400 errors=0 max_abs_err=0 elapsed_ms=763.892"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x42_m994_ZT_from43_1023.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x42_m994_ZT_from43_1023.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      42
+    ],
+    "k": 42,
+    "rank": 994,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 22941,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.839045856,
+    "sha256": "86dcb15eeada6148f7b83944d5393f1e6fd10b81c479855ac48f4ffa9574a85b",
+    "dense_line": "PASS dim=5x7x42 rank=994 ring=ZT D=1 scale=1 nnz=22941 mode=int64 checked_entries=2160900 mac_ops=2147934600 errors=0 max_abs_err=0 elapsed_ms=748.852"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x43_m1011_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x43_m1011_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      43
+    ],
+    "k": 43,
+    "rank": 1011,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 23439,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.836868583,
+    "sha256": "5d76b4346a9d8750f8204fe36cbc8d5f8c11b4055cff7ed53e2da2f69a1bdd07",
+    "dense_line": "PASS dim=5x7x43 rank=1011 ring=ZT D=1 scale=1 nnz=23439 mode=int64 checked_entries=2265025 mac_ops=2289940275 errors=0 max_abs_err=0 elapsed_ms=832.963"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x44_m1032_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x44_m1032_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      44
+    ],
+    "k": 44,
+    "rank": 1032,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 24050,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.836385983,
+    "sha256": "53f22fc2da1101e3e4032072de00f43fa3749799e89804f34fa93c1f9d7a062b",
+    "dense_line": "PASS dim=5x7x44 rank=1032 ring=ZT D=1 scale=1 nnz=24050 mode=int64 checked_entries=2371600 mac_ops=2447491200 errors=0 max_abs_err=0 elapsed_ms=841.734"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x45_m1056_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x45_m1056_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      45
+    ],
+    "k": 45,
+    "rank": 1056,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 24628,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.83709596,
+    "sha256": "176bcd8c99b5453ac9a70451c1dda77882ee97156dc8125c82a55d1373a52907",
+    "dense_line": "PASS dim=5x7x45 rank=1056 ring=ZT D=1 scale=1 nnz=24628 mode=int64 checked_entries=2480625 mac_ops=2619540000 errors=0 max_abs_err=0 elapsed_ms=944.618"
+  },
+  {
+    "bucket": "v1_mod48_out",
+    "file": "5x7x46_m1076_ZT_from48_1104.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x46_m1076_ZT_from48_1104.json",
+    "ok": true,
+    "dim": [
+      5,
+      7,
+      46
+    ],
+    "k": 46,
+    "rank": 1076,
+    "ring_declared": "ZT",
+    "effective_ring": "ZT",
+    "D": 1,
+    "max_abs": 1,
+    "nnz": 25216,
+    "comps": [
+      1,
+      1,
+      1
+    ],
+    "omega": 2.836273987,
+    "sha256": "c96e2a429f356232fc4e8762adbd1d17d0794d2501829d44d11d154f9da6e062",
+    "dense_line": "PASS dim=5x7x46 rank=1076 ring=ZT D=1 scale=1 nnz=25216 mode=int64 checked_entries=2592100 mac_ops=2789099600 errors=0 max_abs_err=0 elapsed_ms=1000.04"
+  },
+  {
+    "bucket": "blocks_canon",
+    "file": "5x7x48_m1104_ZT.json",
+    "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/innovator_mega/family_5x7xk/blocks_canon/5x7x48_m1104_ZT.json",
+    "ok": false,
+    "dim": null,
+    "k": null,
+    "rank": null,
+    "ring_declared": null,
+    "effective_ring": null,
+    "D": null,
+    "max_abs": null,
+    "nnz": null,
+    "comps": null,
+    "omega": null,
+    "sha256": "487496e655b47317a30ede9c5d1bf211ac325c86f9db9a0d67b7e09711ca809d",
+    "dense_line": ""
+  }
+]

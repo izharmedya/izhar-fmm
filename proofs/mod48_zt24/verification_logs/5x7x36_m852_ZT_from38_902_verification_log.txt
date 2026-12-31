@@ -1,0 +1,82 @@
+timestamp_utc: 2026-12-31T18:44:45.771236+00:00
+bucket: v1_mod48_out
+source_candidate: /Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x36_m852_ZT_from38_902.json
+sha256: 0fe6621b94697fa057ab7d388ca814c85b4409dea0639e18651c0d4ee1c0e6e7
+
+=== verify_exact.py ===
+{
+  "path": "/Users/izharmedya/.gemini/antigravity/scratch/fmm-world-record/phase2/researcher_a_optimizer/experiments/v1_mod48_out/5x7x36_m852_ZT_from38_902.json",
+  "ok": true,
+  "dimension": [
+    5,
+    7,
+    36
+  ],
+  "rank": 852,
+  "ring": "ZT",
+  "effective_ring": "ZT",
+  "denominator": 1,
+  "denominator_lcm": 1,
+  "factor_lcm": {
+    "u": 1,
+    "v": 1,
+    "w": 1
+  },
+  "source": "pair_flip_q_init",
+  "nnz_u": 3109,
+  "nnz_v": 8452,
+  "nnz_w": 7322,
+  "nnz_total": 18883,
+  "max_abs_num": 1,
+  "max_den": 1,
+  "non_reduced_warnings": 0,
+  "is_sorted": true,
+  "omega": 2.835570348,
+  "brent": {
+    "mode": "exact_radix_full",
+    "checked_entries": 1587600,
+    "total_ops": 1352635200,
+    "error_count": 0,
+    "max_abs_err": 0,
+    "mismatches": []
+  },
+  "m2_noncommutative": {
+    "trials": 5,
+    "passed": 5,
+    "noncomm_confirmed": 5,
+    "reversed_order_failed": 5,
+    "failures": []
+  },
+  "comps": [
+    1,
+    1,
+    1
+  ],
+  "comps_ok": true,
+  "negative_controls": {
+    "all_caught": true,
+    "controls": {
+      "entry_flip": {
+        "caught": true,
+        "error_count": 22
+      },
+      "sign_flip": {
+        "caught": true,
+        "error_count": 8
+      },
+      "term_drop": {
+        "caught": true,
+        "error_count": 180
+      },
+      "swapped_order": {
+        "caught": true,
+        "error_count": 2492,
+        "note": "W transposed col-major -> row-major"
+      }
+    }
+  },
+  "elapsed_ms": 1026.97
+}
+
+=== verify_dense ===
+PASS dim=5x7x36 rank=852 ring=ZT D=1 scale=1 nnz=18883 mode=int64 checked_entries=1587600 mac_ops=1352635200 errors=0 max_abs_err=0 elapsed_ms=494.772
