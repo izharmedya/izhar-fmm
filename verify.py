@@ -12,15 +12,15 @@ for line in manifest:
     digest, filename = line.split()
     assert hashlib.sha256((root/filename).read_bytes()).hexdigest() == digest
 print('SHA OK',len(manifest))
-best = {}
+schemes = {}
 for path in (root / 'schemes').glob('*.json'):
     match = re.fullmatch(r'([0-9x]+)_m([0-9]+)_(ZT|Q|Z)',path.stem)
     if match:
         fmt, rank, ring = match.groups()
-        assert fmt not in best
-        best[fmt] = (int(rank), ring, path)
-assert len(best) == len(manifest) == 28
-assert {root / line.split()[1] for line in manifest} == {item[2] for item in best.values()}
+        assert (fmt,ring) not in schemes
+        schemes[fmt,ring] = (int(rank), ring, path)
+assert len(schemes) == len(manifest) == 50
+assert {root / line.split()[1] for line in manifest} == {item[2] for item in schemes.values()}
 
 
 @lru_cache(None)
@@ -75,9 +75,24 @@ def check(fmt,rank,ring,path):
 
 
 count = mac = 0
-for fmt,args in best.items():
+for (fmt,_),args in schemes.items():
     equations = check(fmt,*args)
     count += equations
     mac += equations*args[0]
-assert count == 517894180
-print(f"Verified {len(best)} schemes and {count:,} tensor entries ({mac:,} dense terms).")
+assert count == 543828655
+print(f"Verified {len(schemes)} schemes and {count:,} tensor entries ({mac:,} dense terms).")
+
+# Paprzycki's 5x7-ZT residue costs, cyclic_families/residues.csv at b737de4b.
+# External blocks are cited inputs. Only the local tensors are checked above.
+costs = [0, 35, 55, 79, 104, 127, 158, 176, 206, 231, 254, 280, 303, 333, 346, 381, 401, 425, 450, 473, 500, 522, 546, 568, 582, 616, 637, 661, 684, 705, 726, 749, 772, 795, 806, 841, 861, 885, 910, 933, 960, 982, 1004, 1026, 1044, 1063, 1078, 1093]
+new = 0
+for (fmt, ring), (rank, _, path) in schemes.items():
+    if fmt.startswith("5x7x") and path.name != "5x7x28_m680_ZT.json":
+        k = int(fmt.split("x")[-1])
+        assert ring in ("ZT", "Z") and rank < costs[k]
+        costs[k] = rank
+        new += 1
+assert new == 22
+excess = [cost - 23*k for k, cost in enumerate(costs)]
+assert (max(excess[::2]), max(excess[1::2])) == (34, 36)
+print("Checked 48 residue costs. Maximum excess over 23k is 34 (even), 36 (odd).")

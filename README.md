@@ -1,10 +1,11 @@
 # İzhar FMM
 
-Exact bilinear algorithms for 28 rectangular matrix products. For example, the
-[5 × 10 × 22 scheme](schemes/5x10x22_m736_ZT.json) multiplies a 5 × 10 matrix by a
-10 × 22 matrix using 736 products of linear forms. All its coefficients are 0 or ±1.
+**50 exact bilinear schemes for 49 rectangular matrix formats.** Version 0.2 adds
+22 integer schemes for multiplying a 5 × 7 matrix by a 7 × k matrix.
+At k = 28, choose between [678 products with integer coefficients](schemes/5x7x28_m678_Z.json)
+and [680 with coefficients in {−1, 0, 1}](schemes/5x7x28_m680_ZT.json).
 
-## Verify all 28 schemes
+## Verify all 50 schemes
 
 Run from a checkout with Python 3.10 or later. Only the standard library is required.
 
@@ -13,16 +14,70 @@ python3 verify.py
 ```
 
 The verifier checks SHA-256 digests, dimensions, product counts, coefficient classes,
-least common denominators and all 517,894,180 entries of the multiplication tensors.
-A successful run ends with `Verified 28 schemes`.
+least common denominators and all 543,828,655 entries of the multiplication tensors.
+A successful run prints `Verified 50 schemes` followed by the residue check.
 
-## Results as of 31 December 2026
+## 5 × 7 family · v0.2 · 31 December 2026
+
+The reference column uses Bartosz Paprzycki’s [5x7-ZT residue table](https://github.com/compxed/fmm-4x4x6/blob/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families/residues.csv).
+Savings are relative to that fixed construction. Z permits larger coefficients than ZT.
+For example, at k = 23 the reference uses 568 products and a [separate ZT construction](https://github.com/compxed/fmm-4x4x6/tree/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/paired_blocks)
+uses 567. No table here establishes world records or optimality.
+
+| Coefficients | Class | Reference | Products | Saved | Products − 23k |
+|---|---|---:|---:|---:|---:|
+| [5x7x18](schemes/5x7x18_m441_Z.json) | Z | 450 | **441** | 9 | 27 |
+| [5x7x19](schemes/5x7x19_m463_Z.json) | Z | 473 | **463** | 10 | 26 |
+| [5x7x20](schemes/5x7x20_m487_Z.json) | Z | 500 | **487** | 13 | 27 |
+| [5x7x21](schemes/5x7x21_m516_Z.json) | Z | 522 | **516** | 6 | 33 |
+| [5x7x22](schemes/5x7x22_m534_Z.json) | Z | 546 | **534** | 12 | 28 |
+| [5x7x23](schemes/5x7x23_m563_Z.json) | Z | 568 | **563** | 5 | 34 |
+| [5x7x25](schemes/5x7x25_m610_Z.json) | Z | 616 | **610** | 6 | 35 |
+| [5x7x26](schemes/5x7x26_m632_Z.json) | Z | 637 | **632** | 5 | 34 |
+| [5x7x27](schemes/5x7x27_m657_Z.json) | Z | 661 | **657** | 4 | 36 |
+| [5x7x28](schemes/5x7x28_m678_Z.json) | Z | 684 | **678** | 6 | 34 |
+| [5x7x29](schemes/5x7x29_m698_Z.json) | Z | 705 | **698** | 7 | 31 |
+| [5x7x30](schemes/5x7x30_m723_Z.json) | Z | 726 | **723** | 3 | 33 |
+| [5x7x31](schemes/5x7x31_m744_Z.json) | Z | 749 | **744** | 5 | 31 |
+| [5x7x32](schemes/5x7x32_m767_Z.json) | Z | 772 | **767** | 5 | 31 |
+| [5x7x33](schemes/5x7x33_m791_Z.json) | Z | 795 | **791** | 4 | 32 |
+| [5x7x36](schemes/5x7x36_m856_Z.json) | Z | 861 | **856** | 5 | 28 |
+| [5x7x37](schemes/5x7x37_m884_Z.json) | Z | 885 | **884** | 1 | 33 |
+| [5x7x38](schemes/5x7x38_m902_Z.json) | Z | 910 | **902** | 8 | 28 |
+| [5x7x40](schemes/5x7x40_m949_Z.json) | Z | 960 | **949** | 11 | 29 |
+| [5x7x41](schemes/5x7x41_m979_Z.json) | Z | 982 | **979** | 3 | 36 |
+| [5x7x42](schemes/5x7x42_m1000_Z.json) | Z | 1004 | **1000** | 4 | 34 |
+| [5x7x43](schemes/5x7x43_m1023_ZT.json) | ZT | 1026 | **1023** | 3 | 34 |
+
+### An integer upper bound for every positive width
+
+Write k = 48q + r with 0 ≤ r < 48. Split the right matrix into q blocks of
+48 columns and one remainder. Each block uses the same left matrix and
+produces its own output columns. Use [Paprzycki’s 1,104-product block](https://github.com/compxed/fmm-4x4x6/blob/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families/blocks/5x7x48_m1104_ZT.json.gz)
+for each full block. For the last r columns take the row above if available,
+otherwise use the cited residue table, with zero cost for r = 0.
+
+The total is 1,104q + cost(r) = 23k + cost(r) − 23r. The largest excess among
+even residues is 34 and among odd residues is 36. Since k and r have the same
+parity, **23k + 34 products suffice for even k and 23k + 36 for odd k** over
+the integers. For k = 73 the construction uses 1,104 + 610 = 1,714 products.
+The checker verifies the arithmetic for all 48 residues using the cited external
+costs. To verify the external coefficients, see the [upstream checker](https://github.com/compxed/fmm-4x4x6/tree/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families).
+
+## Original 28 schemes · historical comparisons
+
+The following tables retain the original comparison baselines. In a later review,
+[compxed](https://github.com/compxed/fmm-4x4x6/commit/46048852ae2506e7fffd8d10bed0cb417bcb9593)
+also achieved 2,930 for 13×14×27. For 5×14×31 an unequal Strassen split
+(2+3) × (7+7) × (15+16) gives 1,437 integer products using published blocks
+(2×240 + 2×231 + 2×168 + 159), improving on the 1,438 below.
+
 
 The comparison uses a survey of public catalogues. Each file establishes an upper
 bound on the number of bilinear products. Optimality and publication priority remain
 open. Addition counts, scalar multiplications and runtime are separate metrics.
 
-**ZT** uses 0 and ±1. **Z** allows other integers. All 21 integer schemes reduce
+**ZT** uses 0 and ±1. **Z** allows other integers. All 43 integer schemes reduce
 modulo any prime. The seven **Q** schemes use fractions and require the common
 denominator D to be invertible. The last column links to related upstream data.
 
@@ -93,6 +148,12 @@ difference is zero, reduction modulo the base forces the first difference to
 vanish. Dividing by the base and repeating proves equality in every position.
 
 ## Construction and attribution
+
+İzhar Medya directed the search with Gemini in Antigravity. Codex assisted
+with independent verification and release preparation. The 22 additions adapt
+[Paprzycki’s cyclic blocks](https://github.com/compxed/fmm-4x4x6/blob/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families/blocks.csv)
+through column restrictions, elimination of dependent terms and local changes
+of basis or flips. Related widths share intermediate schemes.
 
 The AI-assisted search used slice projection, pair elimination and ternary flips
 for integer coefficients, and aligned block subspaces with exact elimination for
