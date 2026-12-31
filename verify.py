@@ -100,4 +100,54 @@ assert {k: costs[k] for k in (27, 28, 35, 39, 41, 42)} == {
 }
 excess = [cost - 23*k for k, cost in enumerate(costs)]
 assert (max(excess[::2]), max(excess[1::2])) == (33, 35)
-print("Checked 48 residue costs. Maximum excess over 23k is 33 (even), 35 (odd).")
+print("Legacy integer construction, 48 residue costs. Maximum excess over 23k is 33 (even), 35 (odd).")
+
+
+def verify_certificate(name, even, odd):
+    folder = root / 'proofs' / name
+    entries = {}
+    for line in (folder / 'SHA256SUMS').read_text().splitlines():
+        digest, filename = line.split()
+        assert filename not in entries, filename
+        path = folder / filename
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == digest, path
+        entries[filename] = path
+
+    files = {p for p in entries.values() if p.parent == folder / 'witnesses'}
+    assert files == set((folder / 'witnesses').glob('*.json'))
+    costs = {}
+    for path in sorted(files):
+        match = re.fullmatch(r'r(\d\d)_([0-9x]+)_m(\d+)_ZT', path.stem)
+        assert match, path
+        r, fmt, rank = match.groups()
+        r, rank = int(r), int(rank)
+        assert r not in costs and 1 <= r <= 48, path
+        # Small widths are stored in canonical order (cyclic symmetry and transposition).
+        assert fmt == 'x'.join(map(str, sorted((5, 7, r)))), path
+        check(fmt, rank, 'ZT', path)
+        assert rank <= 23*r + (odd if r % 2 else even), path
+        costs[r] = rank
+    assert set(costs) == set(range(1, 49))
+    assert costs[48] == 23*48
+    print(f'{name} OK: 48/48 exact witnesses, even +{even}, odd +{odd}')
+    return costs
+
+
+verify_certificate('mod48_zt24', 24, 24)
+family = verify_certificate('mod48_zt20_22', 20, 22)
+assert family[26] == 618
+assert ('5x7x26', 'ZT', '618') in schemes
+# Only use ternary schemes already checked above for the v1.2 refinement.
+improved = set()
+for (fmt, ring, _), (rank, _, _) in schemes.items():
+    if ring == 'ZT' and fmt.startswith('5x7x'):
+        r = int(fmt.split('x')[-1])
+        if r in family and rank < family[r]:
+            family[r] = rank
+            improved.add(r)
+assert improved == {27, 29, 31, 35, 37, 41}
+overhead = {r: rank - 23*r for r, rank in family.items()}
+assert sum(x <= 20 for x in overhead.values()) == 43
+assert sum(x <= 21 for x in overhead.values()) == 46
+assert {r for r, x in overhead.items() if x == 22} == {23, 43}
+print('5x7xn verified: 618 products at n=26, at most 23n + 20 (even), 23n + 22 (odd)')

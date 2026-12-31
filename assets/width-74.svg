@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-labelledby="title desc">
+  <title id="title">Multiplying a 5 × 7 matrix by a 7 × 74 matrix</title>
+  <desc id="desc">Split the right matrix into 48 and 26 columns. Use the same left matrix for both blocks. This takes 1,104 plus 618 products, or 1,722 in total.</desc>
+  <defs>
+    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M10 0H0V10" fill="none" stroke="#101922" stroke-opacity=".3"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="236" rx="14" fill="#101922"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#f7fafc">
+    <g font-size="19" font-weight="bold">
+      <text x="65" y="38">5 × 7</text>
+      <text x="370" y="38">48 columns</text>
+      <text x="750" y="38" fill="#69ebcb">26 columns</text>
+    </g>
+    <rect x="30" y="70" width="70" height="50" fill="#94a5b5"/>
+    <text x="115" y="103" font-size="25">×</text>
+    <rect x="130" y="60" width="480" height="70" fill="#d9e4ee"/>
+    <rect x="620" y="60" width="260" height="70" fill="#69ebcb"/>
+    <path d="M30 70h70v50H30zM130 60h480v70H130zM620 60h260v70H620z" fill="url(#grid)"/>
+    <g font-size="20">
+      <text x="370" y="164">1,104 products</text>
+      <text x="615" y="164">+</text>
+      <text x="750" y="164" fill="#69ebcb">618 products</text>
+    </g>
+    <path d="M30 183H870" stroke="#3b4956"/>
+    <text x="450" y="218" font-size="23" font-weight="bold">1,722 products for 74 columns</text>
+  </g>
+</svg>
