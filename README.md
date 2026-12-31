@@ -1,6 +1,27 @@
 # İzhar FMM
 
-**56 exact bilinear schemes for 51 rectangular matrix formats.** Version 0.3
+**117 exact bilinear schemes for 104 rectangular matrix formats.**
+The [Phase 1 catalogue](CATALOG.md) lists 102 selected schemes with their
+coefficients, comparison classes, reference counts and recorded origins.
+[Run the verifier](#verify-all-117-schemes) to check every coefficient file offline.
+
+## Phase 1 · v1.0
+
+This update adds 61 schemes to [v0.3](https://github.com/izharmedya/izhar-fmm/tree/b2e1b3ac2f4f5f9d1ae66906ce8ca4a87121dee3).
+They cover 53 additional formats and lower the product count at eight existing
+formats. Some reductions use a broader coefficient class. Earlier files remain
+available for reproducibility. For example, 5 × 7 × 22 now takes
+[533 integer products](schemes/5x7x22_m533_Z.json), down from
+[534](schemes/5x7x22_m534_Z.json).
+
+Of the 102 selected schemes, 50 improve the surveyed rational bounds and
+52 improve bounds within restricted coefficient classes. These comparisons
+use the 31 December 2026 survey. The exact identities establish upper bounds.
+Novelty, discovery priority, optimality and runtime gains require separate evidence.
+
+## Six improvements in v0.3
+
+Version 0.3
 saves one product at each of six widths compared with
 [v0.2](https://github.com/izharmedya/izhar-fmm/tree/5f729bdb8f36ff34901e853801a00fdc92937203).
 For odd widths, the uniform integer bound improves from 23k + 36 to **23k + 35**.
@@ -17,7 +38,7 @@ For odd widths, the uniform integer bound improves from 23k + 36 to **23k + 35**
 At k = 28 the [680-product ternary scheme](schemes/5x7x28_m680_ZT.json)
 remains available for applications restricted to coefficients in {−1, 0, 1}.
 
-## Verify all 56 schemes
+## Verify all 117 schemes
 
 Run from a checkout with Python 3.10 or later. Only the standard library is required.
 
@@ -26,10 +47,10 @@ python3 verify.py
 ```
 
 The verifier checks SHA-256 digests, dimensions, product counts, coefficient classes,
-least common denominators and all 553,266,055 entries of the multiplication tensors.
-A successful run prints `Verified 56 schemes` followed by the residue check.
+least common denominators and all 1,028,456,517 entries of the multiplication tensors.
+A successful run prints `Verified 117 schemes` followed by the residue check.
 
-## 5 × 7 family · v0.3 · 31 December 2026
+## 5 × 7 family · v1.0 · 31 December 2026
 
 The reference column uses Bartosz Paprzycki’s [5x7-ZT residue table](https://github.com/compxed/fmm-4x4x6/blob/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families/residues.csv).
 Savings are relative to that fixed construction. Z permits larger coefficients than ZT.
@@ -39,10 +60,10 @@ uses 567. No table here establishes world records or optimality.
 | Coefficients | Class | Reference | Products | Saved | Products − 23k |
 |---|---|---:|---:|---:|---:|
 | [5x7x18](schemes/5x7x18_m441_Z.json) | Z | 450 | **441** | 9 | 27 |
-| [5x7x19](schemes/5x7x19_m463_Z.json) | Z | 473 | **463** | 10 | 26 |
+| [5x7x19](schemes/5x7x19_m462_Z.json) | Z | 473 | **462** | 11 | 25 |
 | [5x7x20](schemes/5x7x20_m487_Z.json) | Z | 500 | **487** | 13 | 27 |
 | [5x7x21](schemes/5x7x21_m516_Z.json) | Z | 522 | **516** | 6 | 33 |
-| [5x7x22](schemes/5x7x22_m534_Z.json) | Z | 546 | **534** | 12 | 28 |
+| [5x7x22](schemes/5x7x22_m533_Z.json) | Z | 546 | **533** | 13 | 27 |
 | [5x7x23](schemes/5x7x23_m563_Z.json) | Z | 568 | **563** | 5 | 34 |
 | [5x7x25](schemes/5x7x25_m610_Z.json) | Z | 616 | **610** | 6 | 35 |
 | [5x7x26](schemes/5x7x26_m632_Z.json) | Z | 637 | **632** | 5 | 34 |
@@ -93,7 +114,7 @@ The comparison uses a survey of public catalogues. Each file establishes an uppe
 bound on the number of bilinear products. Optimality and publication priority remain
 open. Addition counts, scalar multiplications and runtime are separate metrics.
 
-**ZT** uses 0 and ±1. **Z** allows other integers. All 49 integer schemes reduce
+**ZT** uses 0 and ±1. **Z** allows other integers. All 110 integer schemes reduce
 modulo any prime. The seven **Q** schemes use fractions and require the common
 denominator D to be invertible. The last column links to related upstream data.
 
@@ -164,6 +185,9 @@ difference is zero, reduction modulo the base forces the first difference to
 vanish. Dividing by the base and repeating proves equality in every position.
 
 ## Construction and attribution
+
+See [sources and modifications](CATALOG.md#sources-and-modifications) for the
+Phase 1 selection, including Aviv Orly’s schemes via matmulcatalog.
 
 İzhar Medya directed the search with Gemini in Antigravity. Codex assisted
 with independent verification and release preparation. The 5 × 7 additions adapt
