@@ -1,0 +1,24 @@
+Data license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 İzhar Medya
+
+The data in schemes/ and CATALOG.md, together with the chart in assets/,
+are licensed under Creative Commons Attribution 4.0 International, to the
+extent that İzhar Medya holds the relevant rights.
+
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt this material for any purpose, including commercial
+use, provided you give appropriate credit to İzhar Medya, link to the license,
+and indicate if changes were made.
+
+Several schemes build on previously published work. Retain the attribution
+to Bartosz Paprzycki (https://github.com/compxed/fmm-4x4x6),
+Aviv Orly (https://github.com/avivorly/matmul-explicit-schemes), and
+matmulcatalog (https://github.com/solven-eu/matmulcatalog), whose credited
+coefficient data are available under CC BY 4.0. Third-party inputs retain
+their own terms. See CATALOG.md, section "Sources and modifications".
+
+Original code, including verify.py and .github/workflows/, is licensed
+under the MIT License; see LICENSE.

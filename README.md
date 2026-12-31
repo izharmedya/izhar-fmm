@@ -1,9 +1,77 @@
 # İzhar FMM
 
+**AI-assisted search improved 102 matrix multiplication bounds in our December 2026 survey.**
+50 improvements hold over the rationals and 52 apply within restricted coefficient classes.
+
+[Browse the catalogue](CATALOG.md) · [Verify all 117 schemes](#verify-it-yourself) · [Cite this project](#cite)
+
+[![Verify](https://github.com/izharmedya/izhar-fmm/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/izharmedya/izhar-fmm/actions/workflows/verify.yml)
+[![Code license: MIT](https://img.shields.io/badge/code-MIT-333333)](LICENSE)
+[![Data license: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-555555)](LICENSE-DATA)
+
+For example, multiplying a 5 × 7 matrix by a 7 × 22 matrix takes **533 products**
+with [this scheme](schemes/5x7x22_m533_Z.json), down from 546 in the survey.
+
+<p align="center">
+  <a href="assets/savings.png"><img src="assets/savings.png" width="610" alt="Products saved for 15 matrix formats. The largest savings are 13 over the rationals and 129 with integer coefficients."></a>
+</p>
+
+*Each group has its own scale. White bars compare rational bounds. Grey bars compare integer or ternary bounds. [View the vector chart](assets/savings.svg).*
+
+## Highlights
+
+| Format | Previous reference | New count | Saved | Class |
+|---|---:|---:|---:|---|
+| [5 × 7 × 22](schemes/5x7x22_m533_Z.json) | 546 | **533** | 13 | Z (compared in Q) |
+| [5 × 7 × 40](schemes/5x7x40_m949_Z.json) | 960 | **949** | 11 | Z (compared in Q) |
+| [8 × 11 × 23](schemes/8x11x23_m1255_Z.json) | 1,266 | **1,255** | 11 | Z (compared in Q) |
+| [4 × 7 × 25](schemes/4x7x25_m495_Z.json) | 504 | **495** | 9 | Z (compared in Q) |
+| [4 × 17 × 24](schemes/4x17x24_m1057_Z.json) | 1,066 | **1,057** | 9 | Z (compared in Q) |
+| [5 × 7 × 19](schemes/5x7x19_m462_Z.json) | 471 | **462** | 9 | Z (compared in Q) |
+| [17 × 26 × 27](schemes/17x26x27_m6768_Z.json) | 6,897 | **6,768** | 129 | Z (compared in Z) |
+| [15 × 27 × 28](schemes/15x27x28_m6389_ZT.json) | 6,468 | **6,389** | 79 | ZT (compared in ZT) |
+
+These examples come from the [catalogue](CATALOG.md). **Q** allows fractions, **Z** allows integers, and **ZT** uses only −1, 0 and 1. **Compared in Q** means the previous reference comes from methods that allow fractions. **Compared in Z** or **ZT** means the improvement applies only within that restricted class.
+
+> The exact identities establish upper bounds. Novelty, discovery priority, optimality and runtime gains require separate evidence.
+
+## What is this?
+
+A matrix is a grid of numbers. Multiplying two matrices combines their rows and columns, and computers do it constantly for graphics, simulations and AI. Each format, such as 5 × 7 × 22, describes multiplying a 5 × 7 matrix by a 7 × 22 matrix. The files here are recipes that give the exact same product. Fewer multiplications can make large matrix products faster, particularly when a recipe is applied repeatedly to smaller blocks, although real-world speed also depends on additions and the implementation. The repository contains 117 such recipes for 104 formats; the [catalogue](CATALOG.md) selects 102 of them for comparison.
+
+## How it was made
+
+İzhar Medya directed the search. **Neon**, an AI agent running Gemini in Google Antigravity, started largely from published schemes and smaller building blocks, then searched for ways to remove redundant products or rewrite the coefficients. Several formats share a common starting point. The [catalogue credits](CATALOG.md#sources-and-modifications) Bartosz Paprzycki's catalogue and schemes, Aviv Orly's schemes via matmulcatalog, and the other public catalogues used for comparison.
+
+Every scheme is an exact algebraic identity. [`verify.py`](verify.py) checks each one using only the Python standard library, so anyone can repeat the check offline.
+
+## Verify it yourself
+
+From a local checkout, run the following command with Python 3.10 or later.
+
+```sh
+python3 verify.py
+```
+
+The check compares every coefficient file against [SHA256SUMS](SHA256SUMS), validates dimensions, coefficient classes and denominators, and tests all 1,028,456,517 entries of the multiplication tensors. A successful run prints `Verified 117 schemes` followed by the residue check. GitHub Actions runs the same check on every push and pull request.
+
+## Cite
+
+```text
+İzhar Medya (2026). İzhar FMM: exact bilinear schemes for rectangular matrix multiplication.
+Version 1.0.0. https://github.com/izharmedya/izhar-fmm
+```
+
+See [CITATION.cff](CITATION.cff), and please also credit the original sources of any adapted scheme. Code is under the [MIT License](LICENSE). The schemes and catalogue are under [CC BY 4.0](LICENSE-DATA), with upstream attribution preserved.
+
+---
+
+## Technical details and version history
+
 **117 exact bilinear schemes for 104 rectangular matrix formats.**
 The [Phase 1 catalogue](CATALOG.md) lists 102 selected schemes with their
 coefficients, comparison classes, reference counts and recorded origins.
-[Run the verifier](#verify-all-117-schemes) to check every coefficient file offline.
+[Run the verifier](#verify-it-yourself) to check every coefficient file offline.
 
 ## Phase 1 · v1.0
 
@@ -37,18 +105,6 @@ For odd widths, the uniform integer bound improves from 23k + 36 to **23k + 35**
 
 At k = 28 the [680-product ternary scheme](schemes/5x7x28_m680_ZT.json)
 remains available for applications restricted to coefficients in {−1, 0, 1}.
-
-## Verify all 117 schemes
-
-Run from a checkout with Python 3.10 or later. Only the standard library is required.
-
-```sh
-python3 verify.py
-```
-
-The verifier checks SHA-256 digests, dimensions, product counts, coefficient classes,
-least common denominators and all 1,028,456,517 entries of the multiplication tensors.
-A successful run prints `Verified 117 schemes` followed by the residue check.
 
 ## 5 × 7 family · v1.0 · 31 December 2026
 
