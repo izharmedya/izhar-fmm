@@ -153,3 +153,19 @@ The [632-product integer scheme](schemes/5x7x26_m632_Z.json) from Phase 1 was th
 5 × 7 × 26 in this repository. The 618-product scheme is ternary, so it improves that count in every
 coefficient class, and it is the best count known to us for this format. It is also the r = 26 witness
 of the [+20/+22 family certificate](proofs/mod48_zt20_22/PROOF_TABLE_MOD48_ZT20_22.md).
+
+## v1.2 additions
+
+| Scheme | Class | Previous best here | Products | Saved | Surveyed reference |
+|---|---|---|---:|---:|---:|
+| [5x7x27](schemes/5x7x27_m641_ZT.json) | ZT | 643 | 641 | 2 | 661 |
+| [5x7x29](schemes/5x7x29_m687_ZT.json) | ZT | 688 | 687 | 1 | 705 |
+| [5x7x31](schemes/5x7x31_m733_ZT.json) | ZT | 734 | 733 | 1 | 749 |
+| [5x7x35](schemes/5x7x35_m825_ZT.json) | ZT | 827 | 825 | 2 | 841 |
+| [5x7x37](schemes/5x7x37_m871_ZT.json) | ZT | 873 | 871 | 2 | 885 |
+| [5x7x41](schemes/5x7x41_m964_ZT.json) | ZT | 965 | 964 | 1 | 982 |
+
+The previous best values are the ternary witnesses of the
+[+20/+22 family certificate](proofs/mod48_zt20_22/PROOF_TABLE_MOD48_ZT20_22.md).
+All six new schemes improve both those witnesses and the surveyed catalogue values,
+and are the best counts known to us for these formats. The Phase 1 rows above are kept as historical entries.
