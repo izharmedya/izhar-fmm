@@ -1,11 +1,23 @@
 # İzhar FMM
 
-**50 exact bilinear schemes for 49 rectangular matrix formats.** Version 0.2 adds
-22 integer schemes for multiplying a 5 × 7 matrix by a 7 × k matrix.
-At k = 28, choose between [678 products with integer coefficients](schemes/5x7x28_m678_Z.json)
-and [680 with coefficients in {−1, 0, 1}](schemes/5x7x28_m680_ZT.json).
+**56 exact bilinear schemes for 51 rectangular matrix formats.** Version 0.3
+saves one product at each of six widths compared with
+[v0.2](https://github.com/izharmedya/izhar-fmm/tree/5f729bdb8f36ff34901e853801a00fdc92937203).
+For odd widths, the uniform integer bound improves from 23k + 36 to **23k + 35**.
 
-## Verify all 50 schemes
+| Width k | Previous construction | New integer scheme |
+|---:|---:|---:|
+| 27 | [657](schemes/5x7x27_m657_Z.json) | [656](schemes/5x7x27_m656_Z.json) |
+| 28 | [678](schemes/5x7x28_m678_Z.json) | [677](schemes/5x7x28_m677_Z.json) |
+| 35 | 841 (34 + 1 columns) | [840](schemes/5x7x35_m840_Z.json) |
+| 39 | 933 (34 + 5 columns) | [932](schemes/5x7x39_m932_Z.json) |
+| 41 | [979](schemes/5x7x41_m979_Z.json) | [978](schemes/5x7x41_m978_Z.json) |
+| 42 | [1,000](schemes/5x7x42_m1000_Z.json) | [999](schemes/5x7x42_m999_Z.json) |
+
+At k = 28 the [680-product ternary scheme](schemes/5x7x28_m680_ZT.json)
+remains available for applications restricted to coefficients in {−1, 0, 1}.
+
+## Verify all 56 schemes
 
 Run from a checkout with Python 3.10 or later. Only the standard library is required.
 
@@ -14,10 +26,10 @@ python3 verify.py
 ```
 
 The verifier checks SHA-256 digests, dimensions, product counts, coefficient classes,
-least common denominators and all 543,828,655 entries of the multiplication tensors.
-A successful run prints `Verified 50 schemes` followed by the residue check.
+least common denominators and all 553,266,055 entries of the multiplication tensors.
+A successful run prints `Verified 56 schemes` followed by the residue check.
 
-## 5 × 7 family · v0.2 · 31 December 2026
+## 5 × 7 family · v0.3 · 31 December 2026
 
 The reference column uses Bartosz Paprzycki’s [5x7-ZT residue table](https://github.com/compxed/fmm-4x4x6/blob/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families/residues.csv).
 Savings are relative to that fixed construction. Z permits larger coefficients than ZT.
@@ -34,19 +46,21 @@ uses 567. No table here establishes world records or optimality.
 | [5x7x23](schemes/5x7x23_m563_Z.json) | Z | 568 | **563** | 5 | 34 |
 | [5x7x25](schemes/5x7x25_m610_Z.json) | Z | 616 | **610** | 6 | 35 |
 | [5x7x26](schemes/5x7x26_m632_Z.json) | Z | 637 | **632** | 5 | 34 |
-| [5x7x27](schemes/5x7x27_m657_Z.json) | Z | 661 | **657** | 4 | 36 |
-| [5x7x28](schemes/5x7x28_m678_Z.json) | Z | 684 | **678** | 6 | 34 |
+| [5x7x27](schemes/5x7x27_m656_Z.json) | Z | 661 | **656** | 5 | 35 |
+| [5x7x28](schemes/5x7x28_m677_Z.json) | Z | 684 | **677** | 7 | 33 |
 | [5x7x29](schemes/5x7x29_m698_Z.json) | Z | 705 | **698** | 7 | 31 |
 | [5x7x30](schemes/5x7x30_m723_Z.json) | Z | 726 | **723** | 3 | 33 |
 | [5x7x31](schemes/5x7x31_m744_Z.json) | Z | 749 | **744** | 5 | 31 |
 | [5x7x32](schemes/5x7x32_m767_Z.json) | Z | 772 | **767** | 5 | 31 |
 | [5x7x33](schemes/5x7x33_m791_Z.json) | Z | 795 | **791** | 4 | 32 |
+| [5x7x35](schemes/5x7x35_m840_Z.json) | Z | 841 | **840** | 1 | 35 |
 | [5x7x36](schemes/5x7x36_m856_Z.json) | Z | 861 | **856** | 5 | 28 |
 | [5x7x37](schemes/5x7x37_m884_Z.json) | Z | 885 | **884** | 1 | 33 |
 | [5x7x38](schemes/5x7x38_m902_Z.json) | Z | 910 | **902** | 8 | 28 |
+| [5x7x39](schemes/5x7x39_m932_Z.json) | Z | 933 | **932** | 1 | 35 |
 | [5x7x40](schemes/5x7x40_m949_Z.json) | Z | 960 | **949** | 11 | 29 |
-| [5x7x41](schemes/5x7x41_m979_Z.json) | Z | 982 | **979** | 3 | 36 |
-| [5x7x42](schemes/5x7x42_m1000_Z.json) | Z | 1004 | **1000** | 4 | 34 |
+| [5x7x41](schemes/5x7x41_m978_Z.json) | Z | 982 | **978** | 4 | 35 |
+| [5x7x42](schemes/5x7x42_m999_Z.json) | Z | 1004 | **999** | 5 | 33 |
 | [5x7x43](schemes/5x7x43_m1023_ZT.json) | ZT | 1026 | **1023** | 3 | 34 |
 
 ### An integer upper bound for every positive width
@@ -55,11 +69,13 @@ Write k = 48q + r with 0 ≤ r < 48. Split the right matrix into q blocks of
 48 columns and one remainder. Each block uses the same left matrix and
 produces its own output columns. Use [Paprzycki’s 1,104-product block](https://github.com/compxed/fmm-4x4x6/blob/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families/blocks/5x7x48_m1104_ZT.json.gz)
 for each full block. For the last r columns take the row above if available,
-otherwise use the cited residue table, with zero cost for r = 0.
+otherwise use the cited residue table with zero cost for r = 0 and one
+exception. For r = 15, combine [Perminov’s 298-product width-12 scheme](https://github.com/dronperminov/FastMatrixMultiplication/blob/0c8ebc335fdf9a01a11aa85d78f226d7652d98f2/schemes/results/ZT/5x7x12_m298_ZT.json)
+with the 79-product width-3 block from the table. This costs 377 instead of 381.
 
 The total is 1,104q + cost(r) = 23k + cost(r) − 23r. The largest excess among
-even residues is 34 and among odd residues is 36. Since k and r have the same
-parity, **23k + 34 products suffice for even k and 23k + 36 for odd k** over
+even residues is 34 and among odd residues is 35. Since k and r have the same
+parity, **23k + 34 products suffice for even k and 23k + 35 for odd k** over
 the integers. For k = 73 the construction uses 1,104 + 610 = 1,714 products.
 The checker verifies the arithmetic for all 48 residues using the cited external
 costs. To verify the external coefficients, see the [upstream checker](https://github.com/compxed/fmm-4x4x6/tree/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families).
@@ -77,7 +93,7 @@ The comparison uses a survey of public catalogues. Each file establishes an uppe
 bound on the number of bilinear products. Optimality and publication priority remain
 open. Addition counts, scalar multiplications and runtime are separate metrics.
 
-**ZT** uses 0 and ±1. **Z** allows other integers. All 43 integer schemes reduce
+**ZT** uses 0 and ±1. **Z** allows other integers. All 49 integer schemes reduce
 modulo any prime. The seven **Q** schemes use fractions and require the common
 denominator D to be invertible. The last column links to related upstream data.
 
@@ -87,7 +103,7 @@ denominator D to be invertible. The last column links to related upstream data.
 |---|---|---:|---:|---:|---:|---|
 | [17x22x26](schemes/17x22x26_m5482_Q.json) | Q | 3640 | 5488 | **5482** | 6 | [17x22x26 · 5488](https://github.com/compxed/fmm-4x4x6/blob/main/schemes/17x22x26_m5488_Q.json.gz) |
 | [5x10x22](schemes/5x10x22_m736_ZT.json) | ZT | 1 | 740 | **736** | 4 | [5x10x23 · 754](https://github.com/compxed/fmm-4x4x6/blob/main/schemes/variants/5x10x23_m754_ZT.json.gz) |
-| [5x7x28](schemes/5x7x28_m680_ZT.json) | ZT | 1 | 684 | **680** | 4 | [5x7x29 · 705](https://github.com/compxed/fmm-4x4x6/blob/main/schemes/5x7x29_m705_ZT.json.gz) |
+| [5x7x28](schemes/5x7x28_m677_Z.json) | Z | 684 | **677** | 7 | 33 |
 | [13x14x28](schemes/13x14x28_m2999_Q.json) | Q | 12 | 3001 | **2999** | 2 | [13x14x28 · 3001](https://github.com/compxed/fmm-4x4x6/blob/main/schemes/13x14x28_m3001_Q.json.gz) |
 | [16x22x23](schemes/16x22x23_m4616_Q.json) | Q | 4 | 4618 | **4616** | 2 | [16x22x23 · 4618](https://github.com/compxed/fmm-4x4x6/blob/main/schemes/16x22x23_m4618_Q.json.gz) |
 | [17x22x25](schemes/17x22x25_m5264_Q.json) | Q | 4 | 5266 | **5264** | 2 | [17x22x25 · 5266](https://github.com/compxed/fmm-4x4x6/blob/main/schemes/17x22x25_m5266_Q.json.gz) |
@@ -150,7 +166,7 @@ vanish. Dividing by the base and repeating proves equality in every position.
 ## Construction and attribution
 
 İzhar Medya directed the search with Gemini in Antigravity. Codex assisted
-with independent verification and release preparation. The 22 additions adapt
+with independent verification and release preparation. The 5 × 7 additions adapt
 [Paprzycki’s cyclic blocks](https://github.com/compxed/fmm-4x4x6/blob/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families/blocks.csv)
 through column restrictions, elimination of dependent terms and local changes
 of basis or flips. Related widths share intermediate schemes.
