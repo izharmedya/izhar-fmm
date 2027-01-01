@@ -2,6 +2,36 @@
 
 [Project overview](README.md) · [Verification](README.md#verify-it-yourself) · [Catalogue](CATALOG.md)
 
+## v1.3 · Uniform ternary bound for every width
+
+1 January 2027 · [Proof and 48 coefficient files](proofs/uniform.md)
+
+This release improves 19 widths of the 5 × 7 × n family. The product counts below sum to 47 fewer products across these separate comparisons. Each row compares against the best ternary scheme in v1.2, including the proof files. Earlier files remain available.
+
+The search used ternary flips and elimination on the previous family. Only the lowest verified count per improved width in this snapshot is included. All coefficients are in {−1, 0, 1}. These comparisons refer to our own releases and make no claim of priority.
+
+| Width | v1.2 | v1.3 | Saved | Excess over 23n |
+|---:|---:|---:|---:|---:|
+| 11 | [274](proofs/mod48_zt20_22/witnesses/r11_5x7x11_m274_ZT.json) | [273](schemes/5x7x11_m273_ZT.json) | 1 | 20 |
+| 16 | [388](proofs/mod48_zt20_22/witnesses/r16_5x7x16_m388_ZT.json) | [385](schemes/5x7x16_m385_ZT.json) | 3 | 17 |
+| 18 | [434](proofs/mod48_zt20_22/witnesses/r18_5x7x18_m434_ZT.json) | [431](schemes/5x7x18_m431_ZT.json) | 3 | 17 |
+| 20 | [478](proofs/mod48_zt20_22/witnesses/r20_5x7x20_m478_ZT.json) | [476](schemes/5x7x20_m476_ZT.json) | 2 | 16 |
+| 22 | [526](proofs/mod48_zt20_22/witnesses/r22_5x7x22_m526_ZT.json) | [523](schemes/5x7x22_m523_ZT.json) | 3 | 17 |
+| 23 | [551](proofs/mod48_zt20_22/witnesses/r23_5x7x23_m551_ZT.json) | [546](schemes/5x7x23_m546_ZT.json) | 5 | 17 |
+| 24 | [572](proofs/mod48_zt20_22/witnesses/r24_5x7x24_m572_ZT.json) | [570](schemes/5x7x24_m570_ZT.json) | 2 | 18 |
+| 26 | [618](proofs/mod48_zt20_22/witnesses/r26_5x7x26_m618_ZT.json) | [614](schemes/5x7x26_m614_ZT.json) | 4 | 16 |
+| 28 | [664](proofs/mod48_zt20_22/witnesses/r28_5x7x28_m664_ZT.json) | [661](schemes/5x7x28_m661_ZT.json) | 3 | 17 |
+| 32 | [756](proofs/mod48_zt20_22/witnesses/r32_5x7x32_m756_ZT.json) | [753](schemes/5x7x32_m753_ZT.json) | 3 | 17 |
+| 34 | [802](proofs/mod48_zt20_22/witnesses/r34_5x7x34_m802_ZT.json) | [799](schemes/5x7x34_m799_ZT.json) | 3 | 17 |
+| 36 | [848](proofs/mod48_zt20_22/witnesses/r36_5x7x36_m848_ZT.json) | [845](schemes/5x7x36_m845_ZT.json) | 3 | 17 |
+| 38 | [894](proofs/mod48_zt20_22/witnesses/r38_5x7x38_m894_ZT.json) | [892](schemes/5x7x38_m892_ZT.json) | 2 | 18 |
+| 40 | [940](proofs/mod48_zt20_22/witnesses/r40_5x7x40_m940_ZT.json) | [938](schemes/5x7x40_m938_ZT.json) | 2 | 18 |
+| 41 | [964](schemes/5x7x41_m964_ZT.json) | [963](schemes/5x7x41_m963_ZT.json) | 1 | 20 |
+| 42 | [986](proofs/mod48_zt20_22/witnesses/r42_5x7x42_m986_ZT.json) | [985](schemes/5x7x42_m985_ZT.json) | 1 | 19 |
+| 43 | [1011](proofs/mod48_zt20_22/witnesses/r43_5x7x43_m1011_ZT.json) | [1008](schemes/5x7x43_m1008_ZT.json) | 3 | 19 |
+| 44 | [1032](proofs/mod48_zt20_22/witnesses/r44_5x7x44_m1032_ZT.json) | [1030](schemes/5x7x44_m1030_ZT.json) | 2 | 18 |
+| 45 | [1056](proofs/mod48_zt20_22/witnesses/r45_5x7x45_m1056_ZT.json) | [1055](schemes/5x7x45_m1055_ZT.json) | 1 | 20 |
+
 ## v1.2 · Odd-width 5 × 7 × n improvements
 
 The second round adds six ternary schemes. All six improve the best values previously

@@ -4,32 +4,32 @@
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-333333)](LICENSE)
 [![Data license: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-555555)](LICENSE-DATA)
 
-**Multiply a 5 × 7 matrix by a 7 × 26 matrix in 618 scalar products.**
-The [exact algorithm](schemes/5x7x26_m618_ZT.json) uses only additions and subtractions to form and combine those products.
-It saves **19** against the [surveyed count of 637](https://github.com/compxed/fmm-4x4x6/blob/b737de4bb372f74c121c99edc162b3a1073f8aa5/construction/cyclic_families/residues.csv) and **14** against our [earlier 632](schemes/5x7x26_m632_Z.json).
+**Multiply a 5 × 7 matrix by a 7 × n matrix in at most 23n + 20 scalar products for every positive integer n.** All coefficients are −1, 0 or 1.
 
-[Verify locally](#verify-it-yourself) · [Read the proof](proofs/mod48_zt20_22/PROOF_TABLE_MOD48_ZT20_22.md) · [Browse the catalogue](CATALOG.md) · [Version history](HISTORY.md) · [Cite](#cite)
+[Verify locally](#verify-it-yourself) · [Proof and 48 schemes](proofs/uniform.md) · [Version history](HISTORY.md) · [Catalogue](CATALOG.md) · [Cite](#cite)
 
 ## A bound for every width
 
-For **every positive integer n**, a 5 × 7 matrix can be multiplied by a 7 × n matrix with the following product counts. All coefficients belong to {−1, 0, 1}.
+[Version 1.3](HISTORY.md) improves 19 widths. The previous bound allowed up to 23n + 22 products for odd widths. Improving widths 11, 23, 41, 43 and 45 brings all 48 cases within the same limit.
 
-| Width | At most | Example |
-|:---|:---|:---|
-| Even | **23n + 20** | [26 columns](schemes/5x7x26_m618_ZT.json) · 618 products |
-| Odd | **23n + 22** | [23 columns](proofs/mod48_zt20_22/witnesses/r23_5x7x23_m551_ZT.json) · 551 products |
+| Matrix format | Previous ternary count | New count | Saved |
+|:---|---:|---:|---:|
+| 5 × 7 × 11 | 274 | [**273**](schemes/5x7x11_m273_ZT.json) | 1 |
+| 5 × 7 × 23 | 551 | [**546**](schemes/5x7x23_m546_ZT.json) | 5 |
+| 5 × 7 × 26 | [618](schemes/5x7x26_m618_ZT.json) | [**614**](schemes/5x7x26_m614_ZT.json) | 4 |
+| 5 × 7 × 43 | 1,011 | [**1,008**](schemes/5x7x43_m1008_ZT.json) | 3 |
+
+These comparisons use our previous release. With rational coefficients, [Paprzycki’s 598-product scheme](https://github.com/compxed/fmm-4x4x6/blob/47b4552b11aaec30545937fc7ae61d17ea776402/schemes/rectangular_windows/5x7x26_m598_Q.json.gz) uses fewer products at width 26 and requires fractions.
 
 ### How the blocks fit together
 
 Take a matrix with 74 columns. Split it after column 48, multiply both parts by the same left matrix, then place the two results side by side.
 
-![A 48-column block costs 1,104 products. The remaining 26 columns cost 618. Together they cost 1,722.](assets/width-74.svg)
+![A 48-column block costs 1,104 products. The remaining 26 columns cost 614. Together they cost 1,718.](assets/width-74.svg)
 
 The [48-column block](proofs/mod48_zt20_22/witnesses/r48_5x7x48_m1104_ZT.json) costs exactly 23 × 48 products.
-Write **n = 48q + r** with **1 ≤ r ≤ 48**. Use q full blocks and the [verified scheme for r](proofs/mod48_zt20_22/witnesses/).
-Adding 48 columns preserves parity, so the same two bounds hold at every width.
-
-[Six further improvements](HISTORY.md#v12--odd-width-5--7--n-improvements) bring **43 of 48** widths within 23n + 20. Only widths 23 and 43 still use the full +22 in this construction.
+Write **n = 48q + r** with **1 ≤ r ≤ 48**. Use q full blocks and the [verified scheme for r](proofs/uniform.md).
+Each full block adds exactly 1,104 products, so the excess over 23n comes entirely from the final block. The [certificate](proofs/uniform.md) checks that this excess is at most 20.
 
 > These are upper bounds on scalar products. Establishing optimality, discovery priority or a speedup on specific hardware requires separate evidence.
 
@@ -44,16 +44,16 @@ python3 verify.py
 ```
 
 [GitHub Actions](https://github.com/izharmedya/izhar-fmm/actions/workflows/verify.yml) runs the same command on each push and pull request.
-The [verifier](verify.py) checks file hashes, dimensions, coefficients and every tensor entry for **124 schemes** and **two sets of 48 proof files**. Some files represent the same algorithm.
-It also checks the six later improvements. The final line of a successful run reads
+The [verifier](verify.py) checks file hashes, dimensions, coefficients and every tensor entry for **143 schemes** and **two sets of 48 proof files**. Some files represent the same algorithm.
+It also checks the [uniform bound](proofs/uniform.md) using the best files from all three versions. The final line of a successful run reads
 
 ```text
-5x7xn verified: 618 products at n=26, at most 23n + 20 (even), 23n + 22 (odd)
+5x7xn verified: 614 products at n=26, at most 23n + 20 for all n >= 1
 ```
 
 ## Phase 1 catalogue
 
-The [December 2026 survey](CATALOG.md) lists **102 improvements** across the original comparison set. Of these, **50** beat the surveyed rational bounds and **52** improve bounds within restricted coefficient classes. The repository now contains 124 schemes for 104 formats.
+The [December 2026 survey](CATALOG.md) lists **102 improvements** across the original comparison set. Of these, **50** beat the surveyed rational bounds and **52** improve bounds within restricted coefficient classes. The repository now contains 143 schemes for 110 formats.
 
 <details>
 <summary>Explore 15 selected savings and eight example comparisons</summary>
@@ -126,8 +126,8 @@ The [proof tables](proofs/mod48_zt20_22/PROOF_TABLE_MOD48_ZT20_22.md) also credi
 ## Cite
 
 ```text
-İzhar Medya (2026). İzhar FMM: exact bilinear schemes for rectangular matrix multiplication.
-Version 1.2.0. https://github.com/izharmedya/izhar-fmm
+İzhar Medya (2027). İzhar FMM: exact bilinear schemes for rectangular matrix multiplication.
+Version 1.3.0. https://github.com/izharmedya/izhar-fmm
 ```
 
 See [CITATION.cff](CITATION.cff), and please also credit the original sources of any adapted scheme. Code is under the [MIT License](LICENSE). The schemes and catalogue are under [CC BY 4.0](LICENSE-DATA), with upstream attribution preserved.

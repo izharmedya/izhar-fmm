@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="900" height="236" role="img" aria-labelledby="title desc">
   <title id="title">Multiplying a 5 × 7 matrix by a 7 × 74 matrix</title>
-  <desc id="desc">Split the right matrix into 48 and 26 columns. Use the same left matrix for both blocks. This takes 1,104 plus 618 products, or 1,722 in total.</desc>
+  <desc id="desc">Split the right matrix into 48 and 26 columns. Use the same left matrix for both blocks. This takes 1,104 plus 614 products, or 1,718 in total.</desc>
   <defs>
     <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
       <path d="M10 0H0V10" fill="none" stroke="#101922" stroke-opacity=".3"/>
@@ -21,9 +21,9 @@
     <g font-size="20">
       <text x="370" y="164">1,104 products</text>
       <text x="615" y="164">+</text>
-      <text x="750" y="164" fill="#69ebcb">618 products</text>
+      <text x="750" y="164" fill="#69ebcb">614 products</text>
     </g>
     <path d="M30 183H870" stroke="#3b4956"/>
-    <text x="450" y="218" font-size="23" font-weight="bold">1,722 products for 74 columns</text>
+    <text x="450" y="218" font-size="23" font-weight="bold">1,718 products for 74 columns</text>
   </g>
 </svg>
