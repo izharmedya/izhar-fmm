@@ -2,9 +2,30 @@
 
 [Project overview](README.md) · [Verification](README.md#verify-it-yourself) · [Catalogue](CATALOG.md)
 
+## v1.4 · Lower ternary counts at 12 widths
+
+2 January 2027 · [Proof and 48 coefficient files](proofs/uniform.md)
+
+The AI-assisted search continued with ternary flips on the existing family. The 12 reductions below total 18 products across separate comparisons with v1.3. Each row links to both versions. All earlier schemes remain available. The comparison measures progress within this repository and makes no claim of priority.
+
+| Width | v1.3 | v1.4 | Saved | Excess over 23n |
+|---:|---:|---:|---:|---:|
+| 16 | [385](schemes/5x7x16_m385_ZT.json) | [383](schemes/5x7x16_m383_ZT.json) | 2 | 15 |
+| 18 | [431](schemes/5x7x18_m431_ZT.json) | [428](schemes/5x7x18_m428_ZT.json) | 3 | 14 |
+| 20 | [476](schemes/5x7x20_m476_ZT.json) | [474](schemes/5x7x20_m474_ZT.json) | 2 | 14 |
+| 22 | [523](schemes/5x7x22_m523_ZT.json) | [522](schemes/5x7x22_m522_ZT.json) | 1 | 16 |
+| 23 | [546](schemes/5x7x23_m546_ZT.json) | [544](schemes/5x7x23_m544_ZT.json) | 2 | 15 |
+| 24 | [570](schemes/5x7x24_m570_ZT.json) | [568](schemes/5x7x24_m568_ZT.json) | 2 | 16 |
+| 28 | [661](schemes/5x7x28_m661_ZT.json) | [660](schemes/5x7x28_m660_ZT.json) | 1 | 16 |
+| 34 | [799](schemes/5x7x34_m799_ZT.json) | [798](schemes/5x7x34_m798_ZT.json) | 1 | 16 |
+| 36 | [845](schemes/5x7x36_m845_ZT.json) | [844](schemes/5x7x36_m844_ZT.json) | 1 | 16 |
+| 40 | [938](schemes/5x7x40_m938_ZT.json) | [937](schemes/5x7x40_m937_ZT.json) | 1 | 17 |
+| 42 | [985](schemes/5x7x42_m985_ZT.json) | [984](schemes/5x7x42_m984_ZT.json) | 1 | 18 |
+| 44 | [1030](schemes/5x7x44_m1030_ZT.json) | [1029](schemes/5x7x44_m1029_ZT.json) | 1 | 17 |
+
 ## v1.3 · Uniform ternary bound for every width
 
-1 January 2027 · [Proof and 48 coefficient files](proofs/uniform.md)
+1 January 2027 · [Proof and 48 coefficient files](https://github.com/izharmedya/izhar-fmm/blob/9391577789f4e53829ebdbb5c1314191e006ee6e/proofs/uniform.md)
 
 This release improves 19 widths of the 5 × 7 × n family. The product counts below sum to 47 fewer products across these separate comparisons. Each row compares against the best ternary scheme in v1.2, including the proof files. Earlier files remain available.
 

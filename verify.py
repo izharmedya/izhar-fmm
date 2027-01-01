@@ -20,7 +20,7 @@ for path in (root / 'schemes').glob('*.json'):
         assert (fmt,ring,rank) not in schemes
         schemes[fmt,ring,rank] = (int(rank), ring, path)
 assert len({fmt for fmt, _, _ in schemes}) == 110
-assert len(schemes) == len(manifest) == 143
+assert len(schemes) == len(manifest) == 155
 assert {root / line.split()[1] for line in manifest} == {item[2] for item in schemes.values()}
 
 
@@ -80,7 +80,7 @@ for (fmt,_,_),args in schemes.items():
     equations = check(fmt,*args)
     count += equations
     mac += equations*args[0]
-assert count == 1062030092
+assert count == 1075633717
 print(f"Verified {len(schemes)} schemes and {count:,} tensor entries ({mac:,} dense terms).")
 
 # Paprzycki's 5x7-ZT residue costs, cyclic_families/residues.csv at b737de4b.
@@ -92,7 +92,10 @@ costs[15] = min(costs[15], 298 + costs[3])
 v13 = {11: 273, 16: 385, 18: 431, 20: 476, 22: 523, 23: 546, 24: 570, 26: 614, 28: 661, 32: 753, 34: 799, 36: 845, 38: 892, 40: 938, 41: 963, 42: 985, 43: 1008, 44: 1030, 45: 1055}
 v13_keys = {(f'5x7x{k}', 'ZT', str(rank)) for k, rank in v13.items()}
 assert v13_keys <= schemes.keys()
-legacy = {key: entry for key, entry in schemes.items() if key not in v13_keys}
+v14 = {16: 383, 18: 428, 20: 474, 22: 522, 23: 544, 24: 568, 28: 660, 34: 798, 36: 844, 40: 937, 42: 984, 44: 1029}
+v14_keys = {(f'5x7x{k}', 'ZT', str(rank)) for k, rank in v14.items()}
+assert v14_keys <= schemes.keys()
+legacy = {key: entry for key, entry in schemes.items() if key not in (v13_keys | v14_keys)}
 assert len(legacy) == 124
 widths = set()
 for (fmt, _, _), (rank, ring, path) in legacy.items():
@@ -162,6 +165,10 @@ for r, rank in v13.items():
     family[r] = rank
 assert family[48] == 1104 and family[26] == 614
 assert all(family[r] <= 23*r + 20 for r in range(1, 49))
+assert sum(family[r] - rank for r, rank in v14.items()) == 18
+for r, rank in v14.items():
+    assert rank < family[r]
+    family[r] = rank
 table = (root / 'proofs' / 'uniform.md').read_text()
 rows = re.findall(r'^\| (\d+) \| \[(\d+)\]\(\.\./([^)]+)\) \| (\d+) \|', table, re.M)
 assert len(rows) == 48

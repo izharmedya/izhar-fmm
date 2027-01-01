@@ -10,16 +10,17 @@
 
 ## A bound for every width
 
-[Version 1.3](HISTORY.md) improves 19 widths. The previous bound allowed up to 23n + 22 products for odd widths. Improving widths 11, 23, 41, 43 and 45 brings all 48 cases within the same limit.
+[Version 1.4](HISTORY.md) reduces the product count at 12 widths compared with v1.3. The largest drop is at width 18, from 431 to 428. These improvements also apply whenever the final block has one of those widths. The uniform bound remains **23n + 20**.
 
-| Matrix format | Previous ternary count | New count | Saved |
+| Matrix format | v1.3 | v1.4 | Saved |
 |:---|---:|---:|---:|
-| 5 × 7 × 11 | 274 | [**273**](schemes/5x7x11_m273_ZT.json) | 1 |
-| 5 × 7 × 23 | 551 | [**546**](schemes/5x7x23_m546_ZT.json) | 5 |
-| 5 × 7 × 26 | [618](schemes/5x7x26_m618_ZT.json) | [**614**](schemes/5x7x26_m614_ZT.json) | 4 |
-| 5 × 7 × 43 | 1,011 | [**1,008**](schemes/5x7x43_m1008_ZT.json) | 3 |
+| 5 × 7 × 16 | 385 | [**383**](schemes/5x7x16_m383_ZT.json) | 2 |
+| 5 × 7 × 18 | 431 | [**428**](schemes/5x7x18_m428_ZT.json) | 3 |
+| 5 × 7 × 20 | 476 | [**474**](schemes/5x7x20_m474_ZT.json) | 2 |
+| 5 × 7 × 23 | 546 | [**544**](schemes/5x7x23_m544_ZT.json) | 2 |
+| 5 × 7 × 24 | 570 | [**568**](schemes/5x7x24_m568_ZT.json) | 2 |
 
-These comparisons use our previous release. With rational coefficients, [Paprzycki’s 598-product scheme](https://github.com/compxed/fmm-4x4x6/blob/47b4552b11aaec30545937fc7ae61d17ea776402/schemes/rectangular_windows/5x7x26_m598_Q.json.gz) uses fewer products at width 26 and requires fractions.
+At width 26 our [ternary scheme](schemes/5x7x26_m614_ZT.json) still uses 614 products. With rational coefficients, [Paprzycki’s 598-product scheme](https://github.com/compxed/fmm-4x4x6/blob/47b4552b11aaec30545937fc7ae61d17ea776402/schemes/rectangular_windows/5x7x26_m598_Q.json.gz) uses fewer products at width 26 and requires fractions.
 
 ### How the blocks fit together
 
@@ -44,8 +45,8 @@ python3 verify.py
 ```
 
 [GitHub Actions](https://github.com/izharmedya/izhar-fmm/actions/workflows/verify.yml) runs the same command on each push and pull request.
-The [verifier](verify.py) checks file hashes, dimensions, coefficients and every tensor entry for **143 schemes** and **two sets of 48 proof files**. Some files represent the same algorithm.
-It also checks the [uniform bound](proofs/uniform.md) using the best files from all three versions. The final line of a successful run reads
+The [verifier](verify.py) checks file hashes, dimensions, coefficients and every tensor entry for **155 schemes** and **two sets of 48 proof files**. Some files represent the same algorithm.
+It also checks the [uniform bound](proofs/uniform.md) using the best files from the published versions. The final line of a successful run reads
 
 ```text
 5x7xn verified: 614 products at n=26, at most 23n + 20 for all n >= 1
@@ -53,7 +54,7 @@ It also checks the [uniform bound](proofs/uniform.md) using the best files from 
 
 ## Phase 1 catalogue
 
-The [December 2026 survey](CATALOG.md) lists **102 improvements** across the original comparison set. Of these, **50** beat the surveyed rational bounds and **52** improve bounds within restricted coefficient classes. The repository now contains 143 schemes for 110 formats.
+The [December 2026 survey](CATALOG.md) lists **102 improvements** across the original comparison set. Of these, **50** beat the surveyed rational bounds and **52** improve bounds within restricted coefficient classes. The repository now contains 155 schemes for 110 formats.
 
 <details>
 <summary>Explore 15 selected savings and eight example comparisons</summary>
@@ -127,7 +128,7 @@ The [proof tables](proofs/mod48_zt20_22/PROOF_TABLE_MOD48_ZT20_22.md) also credi
 
 ```text
 İzhar Medya (2027). İzhar FMM: exact bilinear schemes for rectangular matrix multiplication.
-Version 1.3.0. https://github.com/izharmedya/izhar-fmm
+Version 1.4.0. https://github.com/izharmedya/izhar-fmm
 ```
 
 See [CITATION.cff](CITATION.cff), and please also credit the original sources of any adapted scheme. Code is under the [MIT License](LICENSE). The schemes and catalogue are under [CC BY 4.0](LICENSE-DATA), with upstream attribution preserved.
