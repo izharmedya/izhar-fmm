@@ -10,15 +10,43 @@
 
 ## A bound for every width
 
-[Version 1.4](HISTORY.md) reduces the product count at 12 widths compared with v1.3. The largest drop is at width 18, from 431 to 428. These improvements also apply whenever the final block has one of those widths. The uniform bound remains **23n + 20**.
+[Version 1.5](HISTORY.md) adds 14 ternary schemes for the 5 × 7 × n family, found by Neon, an AI agent running Gemini in Google Antigravity and directed by İzhar Medya. Each file was checked again with exact integer arithmetic. At every width from 8 through 14 the new counts are below every published scheme we found, including schemes that use fractions. At widths 16, 27, 31, 34, 35, 37 and 39 the new counts are one product below our v1.4 schemes, but published schemes with rational coefficients still use fewer products. These improvements also apply whenever the final block has one of those widths. The uniform bound remains **23n + 20**. None of these results has been peer-reviewed.
 
-| Matrix format | v1.3 | v1.4 | Saved |
+| Matrix format | v1.4 | v1.5 | Saved |
 |:---|---:|---:|---:|
-| 5 × 7 × 16 | 385 | [**383**](schemes/5x7x16_m383_ZT.json) | 2 |
-| 5 × 7 × 18 | 431 | [**428**](schemes/5x7x18_m428_ZT.json) | 3 |
-| 5 × 7 × 20 | 476 | [**474**](schemes/5x7x20_m474_ZT.json) | 2 |
-| 5 × 7 × 23 | 546 | [**544**](schemes/5x7x23_m544_ZT.json) | 2 |
-| 5 × 7 × 24 | 570 | [**568**](schemes/5x7x24_m568_ZT.json) | 2 |
+| 5 × 7 × 8 | [204](proofs/mod48_zt20_22/witnesses/r08_5x7x8_m204_ZT.json) | [**196**](schemes/5x7x8_m196_ZT.json) | 8 |
+| 5 × 7 × 9 | [227](proofs/mod48_zt20_22/witnesses/r09_5x7x9_m227_ZT.json) | [**222**](schemes/5x7x9_m222_ZT.json) | 5 |
+| 5 × 7 × 10 | [250](proofs/mod48_zt20_22/witnesses/r10_5x7x10_m250_ZT.json) | [**248**](schemes/5x7x10_m248_ZT.json) | 2 |
+| 5 × 7 × 11 | [273](schemes/5x7x11_m273_ZT.json) | [**268**](schemes/5x7x11_m268_ZT.json) | 5 |
+| 5 × 7 × 12 | [296](proofs/mod48_zt20_22/witnesses/r12_5x7x12_m296_ZT.json) | [**288**](schemes/5x7x12_m288_ZT.json) | 8 |
+| 5 × 7 × 13 | [318](proofs/mod48_zt20_22/witnesses/r13_5x7x13_m318_ZT.json) | [**314**](schemes/5x7x13_m314_ZT.json) | 4 |
+| 5 × 7 × 14 | [342](proofs/mod48_zt20_22/witnesses/r14_5x7x14_m342_ZT.json) | [**335**](schemes/5x7x14_m335_ZT.json) | 7 |
+| 5 × 7 × 16 | [383](schemes/5x7x16_m383_ZT.json) | [**382**](schemes/5x7x16_m382_ZT.json) | 1 |
+| 5 × 7 × 27 | [641](schemes/5x7x27_m641_ZT.json) | [**640**](schemes/5x7x27_m640_ZT.json) | 1 |
+| 5 × 7 × 31 | [733](schemes/5x7x31_m733_ZT.json) | [**732**](schemes/5x7x31_m732_ZT.json) | 1 |
+| 5 × 7 × 34 | [798](schemes/5x7x34_m798_ZT.json) | [**797**](schemes/5x7x34_m797_ZT.json) | 1 |
+| 5 × 7 × 35 | [825](schemes/5x7x35_m825_ZT.json) | [**824**](schemes/5x7x35_m824_ZT.json) | 1 |
+| 5 × 7 × 37 | [871](schemes/5x7x37_m871_ZT.json) | [**870**](schemes/5x7x37_m870_ZT.json) | 1 |
+| 5 × 7 × 39 | [917](proofs/mod48_zt20_22/witnesses/r39_5x7x39_m917_ZT.json) | [**916**](schemes/5x7x39_m916_ZT.json) | 1 |
+
+| Width | Previous best published | v1.5 |
+|---:|---|---:|
+| 8 | 204, [Perminov’s rank table](https://github.com/dronperminov/FastMatrixMultiplication/blob/0c8ebc335fdf9a01a11aa85d78f226d7652d98f2/docs/ranks.md) | 196 |
+| 9 | 229, [Perminov’s rank table](https://github.com/dronperminov/FastMatrixMultiplication/blob/0c8ebc335fdf9a01a11aa85d78f226d7652d98f2/docs/ranks.md) | 222 |
+| 10 | 254, [Perminov’s rank table](https://github.com/dronperminov/FastMatrixMultiplication/blob/0c8ebc335fdf9a01a11aa85d78f226d7652d98f2/docs/ranks.md) | 248 |
+| 11 | 276 over Q, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/balanced/5x7x11_m276_Q.json.gz); 277, [Perminov’s rank table](https://github.com/dronperminov/FastMatrixMultiplication/blob/0c8ebc335fdf9a01a11aa85d78f226d7652d98f2/docs/ranks.md) | 268 |
+| 12 | 296 over Q, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/construction/grouped_234/inner/5x7x12_m296_Q.json.gz); 298, [Perminov’s rank table](https://github.com/dronperminov/FastMatrixMultiplication/blob/0c8ebc335fdf9a01a11aa85d78f226d7652d98f2/docs/ranks.md) | 288 |
+| 13 | 322 over Q, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/balanced/5x7x13_m322_Q.json.gz); 324 over Z, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/cyclic_cuts/5x7x13_m324_Z.json.gz); 325, [Perminov’s rank table](https://github.com/dronperminov/FastMatrixMultiplication/blob/0c8ebc335fdf9a01a11aa85d78f226d7652d98f2/docs/ranks.md) | 314 |
+| 14 | 339 over Z, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/cyclic_cuts/5x7x14_m339_Z.json.gz); 346, [Perminov’s rank table](https://github.com/dronperminov/FastMatrixMultiplication/blob/0c8ebc335fdf9a01a11aa85d78f226d7652d98f2/docs/ranks.md) | 335 |
+| 16 | 368 over Q, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x16_m368_Q.json.gz); 394 over Z, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/integer_layers/5x7x16_m394_Z.json.gz) | 382 |
+| 27 | 628 over Q, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x27_m628_Q.json.gz) | 640 |
+| 31 | 720 over Q, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x31_m720_Q.json.gz); 749 ternary, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/5x7x31_m749_ZT.json.gz) | 732 |
+| 34 | 782 over Q, from Paprzycki’s [368-product 5 × 7 × 16 scheme](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x16_m368_Q.json.gz) and [414-product 5 × 7 × 18 scheme](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x18_m414_Q.json.gz); 806 ternary, [Paprzycki](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/construction/cyclic_families/blocks/5x7x34_m806_ZT.json.gz) | 797 |
+| 35 | 812 over Q, from Paprzycki’s [368-product 5 × 7 × 16 scheme](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x16_m368_Q.json.gz) and [444-product 5 × 7 × 19 scheme](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x19_m444_Q.json.gz) | 824 |
+| 37 | 858 over Q, from Paprzycki’s [368-product 5 × 7 × 16 scheme](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x16_m368_Q.json.gz) and [490-product 5 × 7 × 21 scheme](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x21_m490_Q.json.gz) | 870 |
+| 39 | 904 over Q, from Paprzycki’s [368-product 5 × 7 × 16 scheme](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x16_m368_Q.json.gz) and [536-product 5 × 7 × 23 scheme](https://github.com/compxed/fmm-4x4x6/blob/05c2bf6b80ae6123bddae854e073802196973d57/schemes/rectangular_windows/5x7x23_m536_Q.json.gz) | 916 |
+
+At widths 34, 35, 37 and 39 the rational comparison is a direct sum of Paprzycki’s 5 × 7 × 16 scheme with another of his rational schemes. The “previous best published” column lists the lowest published counts we found in Perminov’s and Paprzycki’s repositories as of 2 January 2027, including these direct sums. It is not a claim of priority. Sedoglavic’s catalogue at fmm.univ-lille.fr, last modified on 18 December 2026, lists no lower count at any of these widths.
 
 At width 26 our [ternary scheme](schemes/5x7x26_m614_ZT.json) still uses 614 products. With rational coefficients, [Paprzycki’s 598-product scheme](https://github.com/compxed/fmm-4x4x6/blob/47b4552b11aaec30545937fc7ae61d17ea776402/schemes/rectangular_windows/5x7x26_m598_Q.json.gz) uses fewer products at width 26 and requires fractions.
 
@@ -45,7 +73,7 @@ python3 verify.py
 ```
 
 [GitHub Actions](https://github.com/izharmedya/izhar-fmm/actions/workflows/verify.yml) runs the same command on each push and pull request.
-The [verifier](verify.py) checks file hashes, dimensions, coefficients and every tensor entry for **155 schemes** and **two sets of 48 proof files**. Some files represent the same algorithm.
+The [verifier](verify.py) checks file hashes, dimensions, coefficients and every tensor entry for **169 schemes** and **two sets of 48 proof files**. Some files represent the same algorithm.
 It also checks the [uniform bound](proofs/uniform.md) using the best files from the published versions. The final line of a successful run reads
 
 ```text
@@ -54,7 +82,7 @@ It also checks the [uniform bound](proofs/uniform.md) using the best files from 
 
 ## Phase 1 catalogue
 
-The [December 2026 survey](CATALOG.md) lists **102 improvements** across the original comparison set. Of these, **50** beat the surveyed rational bounds and **52** improve bounds within restricted coefficient classes. The repository now contains 155 schemes for 110 formats.
+The [December 2026 survey](CATALOG.md) lists **102 improvements** across the original comparison set. Of these, **50** beat the surveyed rational bounds and **52** improve bounds within restricted coefficient classes. The repository now contains 169 schemes for 116 formats.
 
 <details>
 <summary>Explore 15 selected savings and eight example comparisons</summary>
@@ -128,7 +156,7 @@ The [proof tables](proofs/mod48_zt20_22/PROOF_TABLE_MOD48_ZT20_22.md) also credi
 
 ```text
 İzhar Medya (2027). İzhar FMM: exact bilinear schemes for rectangular matrix multiplication.
-Version 1.4.0. https://github.com/izharmedya/izhar-fmm
+Version 1.5.0. https://github.com/izharmedya/izhar-fmm
 ```
 
 See [CITATION.cff](CITATION.cff), and please also credit the original sources of any adapted scheme. Code is under the [MIT License](LICENSE). The schemes and catalogue are under [CC BY 4.0](LICENSE-DATA), with upstream attribution preserved.
